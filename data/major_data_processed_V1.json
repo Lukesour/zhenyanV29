@@ -1,0 +1,5231 @@
+[
+  {
+    "major_id": "72540",
+    "detail_url": "https://m.compassedu.hk/majr/72540",
+    "source_url": "https://m.compassedu.hk/majr/72540",
+    "school_name": "麻省理工学院",
+    "major_name_chinese": "计算科学与工程硕士",
+    "major_name_english": "MS in Computational Science and Engineering",
+    "major_direction": "计算机",
+    "qs_ranking": 1,
+    "project_category": "STEM 确认",
+    "admission_time": "秋季",
+    "project_duration": "两年",
+    "tuition": "28,795美元/学期",
+    "project_introduction": "【锐评】该项目无疑是计算科学领域的顶尖项目，但最关键的信息是其官网明确指出“硕士项目（SM in CSE）将暂停招生，直至另行通知”。因此，对于近期的申请者来说，该项目当前处于不可申请的状态，任何相关的准备和规划都需基于其未来可能恢复招生的预期。项目本身技术性极强，横跨计算机科学、数学和工程学，旨在解决复杂的科学与工程计算问题，录取门槛极高，对申请者的数学（尤其是线性代数和多元微积分）和计算背景有非常严格的要求。",
+    "application_requirements": "需要一些计算科学与工程 (CSE) 背景，并获得 CSE 学位。入学没有特定的先决条件课程。 但是，我们确实希望未来的学生在核心学科领域拥有坚实的基础，例如工程、材料科学、物理学或数学。 该项目技术性很强，因此，希望所有申请者对线性代数和多元微积分都有扎实的基础和理解。",
+    "location": "美国",
+    "language_requirements": {
+      "toefl": {
+        "accepted": false,
+        "total_score": null,
+        "sub_scores": null
+      },
+      "ielts": {
+        "accepted": true,
+        "total_score": null,
+        "sub_scores": null
+      }
+    },
+    "gmat_required": false,
+    "gre_required": true,
+    "application_rounds": [
+      {
+        "round": "1",
+        "timeline": "- 2023-12-15"
+      }
+    ],
+    "curriculum": [
+      {
+        "chinese_name": "MS in Computational Science and Engineering（暂停招生）",
+        "english_name": ""
+      }
+    ],
+    "curriculum_count": 1
+  },
+  {
+    "major_id": "65569",
+    "detail_url": "https://m.compassedu.hk/majr/65569",
+    "source_url": "https://m.compassedu.hk/majr/65569",
+    "school_name": "麻省理工学院",
+    "major_name_chinese": "金融硕士",
+    "major_name_english": "Master of Finance",
+    "major_direction": "金融",
+    "qs_ranking": 1,
+    "project_category": "STEM 确认",
+    "admission_time": "秋季",
+    "project_duration": "12或18个月",
+    "tuition": "80718美元/年",
+    "project_introduction": "【锐评】作为全球顶尖的量化金融项目，MIT的MFin是“Quant”的摇篮，而非通才式的金融硕士。其课程极度硬核，深度和广度上都紧贴业界前沿，尤其在金融工程、量化资产管理和风险管理方面。申请门槛极高，尤其看重申请者的数学、统计和编程能力，录取学生背景高度同质化，多为顶尖学校的理工科背景。12个月和18个月的选项为学生提供了实习和求职的灵活性。高昂的学费对应的是顶级的师资和无与伦比的就业前景，毕业生是华尔街顶级投行、对冲基金和资产管理公司争抢的对象。这是一个目标明确、为顶尖量化金融岗位量身打造的项目，不适合背景不符或职业目标不明确的申请者。",
+    "application_requirements": "需要学习过线性代数、微积分、概率论、随机过程、统计学/计量经济学的课程与掌握计算机编程技能",
+    "location": "美国",
+    "language_requirements": {
+      "toefl": {
+        "accepted": true,
+        "total_score": null,
+        "sub_scores": "Optional"
+      },
+      "ielts": {
+        "accepted": true,
+        "total_score": null,
+        "sub_scores": "Optional"
+      }
+    },
+    "gmat_required": true,
+    "gre_required": true,
+    "application_rounds": [
+      {
+        "round": "1",
+        "timeline": "- 2025-01-03"
+      }
+    ],
+    "curriculum": [
+      {
+        "chinese_name": "所属学校      麻省理工学院 Massachusetts Institute of Technology     2     1",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "麻省理工学院 Massachusetts Institute of Technology     2     1",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Massachusetts Institute of Technology"
+      }
+    ],
+    "curriculum_count": 3
+  },
+  {
+    "major_id": "73510",
+    "detail_url": "https://m.compassedu.hk/majr/73510",
+    "source_url": "https://m.compassedu.hk/majr/73510",
+    "school_name": "麻省理工学院",
+    "major_name_chinese": "高级制造与设计工学硕士",
+    "major_name_english": "MEng in Advanced Manufacturing and Design",
+    "major_direction": "机械工程",
+    "qs_ranking": 1,
+    "project_category": "",
+    "admission_time": "秋季",
+    "project_duration": "",
+    "tuition": "",
+    "project_introduction": "【锐评】此项目聚焦于制造业的前沿领域，如增材制造（3D打印）、工业物联网、机器人技术和可持续设计，精准地把握了“工业4.0”的脉搏。它并非传统的机械工程硕士，而是深度融合了设计思维、制造工艺和商业策略。对于有志于革新制造业、而非从事传统机械设计工作的工程师而言，该项目具有强大的吸引力。然而，当前信息缺失了关键的学制和学费，这对申请者的规划构成了障碍。申请者应主动查询官网以获取最新、最准确的信息，并需具备扎实的工程基础和对制造业未来趋势的深刻理解。",
+    "application_requirements": "",
+    "location": "美国",
+    "language_requirements": {
+      "toefl": {
+        "accepted": true,
+        "total_score": null,
+        "sub_scores": "100"
+      },
+      "ielts": {
+        "accepted": true,
+        "total_score": null,
+        "sub_scores": null
+      }
+    },
+    "gmat_required": false,
+    "gre_required": true,
+    "application_rounds": [
+      {
+        "round": "1",
+        "timeline": "- 2022-12-15"
+      }
+    ],
+    "curriculum": [
+      {
+        "chinese_name": "",
+        "english_name": "MEng in Advanced Manufacturing and Design"
+      },
+      {
+        "chinese_name": "工科 机械工程",
+        "english_name": ""
+      }
+    ],
+    "curriculum_count": 2
+  },
+  {
+    "major_id": "71808",
+    "detail_url": "https://m.compassedu.hk/majr/71808",
+    "source_url": "https://m.compassedu.hk/majr/71808",
+    "school_name": "麻省理工学院",
+    "major_name_chinese": "机械工程硕士",
+    "major_name_english": "MS in Mechanical Engineering",
+    "major_direction": "机械工程",
+    "qs_ranking": 1,
+    "project_category": "",
+    "admission_time": "秋季",
+    "project_duration": "",
+    "tuition": "",
+    "project_introduction": "【锐评】作为麻省理工学院的王牌项目之一，该机械工程硕士（通常为研究型MS）代表了该领域的最高学术水平。其优势在于无与伦比的师资力量、顶尖的科研设施以及宽广的研究方向，涵盖从纳米技术到海洋工程的几乎所有前沿领域。该项目尤其适合志在攻读博士学位或进入顶级研发机构的学生。申请难度极大，极其看重申请者的研究经历、学术潜力和GPA。值得注意的是，信息中缺少学制和学费，且申请截止日期较为陈旧，申请者必须以官网的最新信息为准。",
+    "application_requirements": "",
+    "location": "美国",
+    "language_requirements": {
+      "toefl": {
+        "accepted": true,
+        "total_score": null,
+        "sub_scores": "100"
+      },
+      "ielts": {
+        "accepted": true,
+        "total_score": null,
+        "sub_scores": null
+      }
+    },
+    "gmat_required": false,
+    "gre_required": true,
+    "application_rounds": [
+      {
+        "round": "1",
+        "timeline": "- 2022-12-15"
+      }
+    ],
+    "curriculum": [
+      {
+        "chinese_name": "",
+        "english_name": "MS in Mechanical Engineering"
+      },
+      {
+        "chinese_name": "工科 机械工程",
+        "english_name": ""
+      }
+    ],
+    "curriculum_count": 2
+  },
+  {
+    "major_id": "65504",
+    "detail_url": "https://m.compassedu.hk/majr/65504",
+    "source_url": "https://m.compassedu.hk/majr/65504",
+    "school_name": "麻省理工学院",
+    "major_name_chinese": "商业分析硕士",
+    "major_name_english": "Master of Business Analytics",
+    "major_direction": "商业分析",
+    "qs_ranking": 1,
+    "project_category": "STEM 确认",
+    "admission_time": "秋季",
+    "project_duration": "12个月",
+    "tuition": "82368美元",
+    "project_introduction": "【锐评】MIT的MBAn是商业分析领域的开创者和标杆，常年位居全球排名榜首。项目核心优势在于其与工业界的紧密联系，特别是为期7个月的Analytics Capstone Project，学生将直接与顶级公司合作解决真实的商业问题，提供了宝贵的实战经验。课程设计兼顾技术深度（机器学习、优化方法）和商业应用，旨在培养能用数据解决商业问题的领袖。录取竞争异常激烈，不仅要求申请者有强大的数理和编程背景，还看重其商业洞察力和沟通能力。虽然学费高昂且学制紧张，但其毕业生极高的就业率和薪资水平证明了该项目卓越的投资回报率。",
+    "application_requirements": "",
+    "location": "美国",
+    "language_requirements": {
+      "toefl": {
+        "accepted": true,
+        "total_score": null,
+        "sub_scores": null
+      },
+      "ielts": {
+        "accepted": true,
+        "total_score": null,
+        "sub_scores": null
+      }
+    },
+    "gmat_required": true,
+    "gre_required": true,
+    "application_rounds": [
+      {
+        "round": "1",
+        "timeline": "- 2025-01-03"
+      }
+    ],
+    "curriculum": [
+      {
+        "chinese_name": "所属学校      麻省理工学院 Massachusetts Institute of Technology     2     1",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "麻省理工学院 Massachusetts Institute of Technology     2     1",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Massachusetts Institute of Technology"
+      }
+    ],
+    "curriculum_count": 3
+  },
+  {
+    "major_id": "71870",
+    "detail_url": "https://m.compassedu.hk/majr/71870",
+    "source_url": "https://m.compassedu.hk/majr/71870",
+    "school_name": "麻省理工学院",
+    "major_name_chinese": "材料科学与工程理学硕士",
+    "major_name_english": "Master of Science in Materials Science and Engineering",
+    "major_direction": "材料",
+    "qs_ranking": 1,
+    "project_category": "",
+    "admission_time": "秋季",
+    "project_duration": "1年",
+    "tuition": "55510美元/年",
+    "project_introduction": "【锐评】作为全球材料科学排名第一的学府，MIT的此项目代表了该领域的顶尖水平。项目通常是研究导向，为学生提供深入探索材料科学前沿的机会，如图纳米材料、生物材料、能源材料等。对于希望在学术界继续深造（攻读博士）或进入高科技产业（如半导体、新能源、航空航天）从事核心研发工作的学生来说，这是一个理想的跳板。申请者需要有极强的本科专业背景和研究经历。值得注意的是，该项目信息中GRE为“非必需”，这在MIT的顶尖工科项目中较为少见，申请者需仔细核对官网以确认最新政策，因为这可能反映了招生评估标准的变化，更侧重于研究背景和实践经验。",
+    "application_requirements": "",
+    "location": "美国",
+    "language_requirements": {
+      "toefl": {
+        "accepted": true,
+        "total_score": null,
+        "sub_scores": "100"
+      },
+      "ielts": {
+        "accepted": true,
+        "total_score": null,
+        "sub_scores": null
+      }
+    },
+    "gmat_required": false,
+    "gre_required": false,
+    "application_rounds": [
+      {
+        "round": "1",
+        "timeline": "- 2022-12-01"
+      }
+    ],
+    "curriculum": [
+      {
+        "chinese_name": "所属学校      麻省理工学院 Massachusetts Institute of Technology     2     1",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "麻省理工学院 Massachusetts Institute of Technology     2     1",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Massachusetts Institute of Technology"
+      }
+    ],
+    "curriculum_count": 3
+  },
+  {
+    "major_id": "71967",
+    "detail_url": "https://m.compassedu.hk/majr/71967",
+    "source_url": "https://m.compassedu.hk/majr/71967",
+    "school_name": "麻省理工学院",
+    "major_name_chinese": "土木与环境工程工学硕士",
+    "major_name_english": "MEng Civil and Environmental Engineering",
+    "major_direction": "土木工程",
+    "qs_ranking": 1,
+    "project_category": "",
+    "admission_time": "秋季",
+    "project_duration": "90学分",
+    "tuition": "55510美元/学年",
+    "project_introduction": "【锐评】MIT的土木与环境工程（CEE）早已超越传统“土木”范畴，其MEng项目更侧重于培养能够解决复杂系统性问题的行业领导者。项目的研究方向非常前沿，通常结合了数据科学、可持续发展、智能城市和气候变化等跨学科领域。此MEng项目相比研究型的MS项目，更偏向于实践和职业导向，适合希望在一年内快速提升专业技能进入业界的学生。90学分的设置意味着课程强度极大。申请者除了需要具备扎实的土木工程基础，还应展现出对解决全球性环境和基础设施挑战的热情和潜力。",
+    "application_requirements": "",
+    "location": "美国",
+    "language_requirements": {
+      "toefl": {
+        "accepted": true,
+        "total_score": null,
+        "sub_scores": "100"
+      },
+      "ielts": {
+        "accepted": true,
+        "total_score": null,
+        "sub_scores": "7.5"
+      }
+    },
+    "gmat_required": false,
+    "gre_required": true,
+    "application_rounds": [
+      {
+        "round": "1",
+        "timeline": "- 2022-12-01"
+      }
+    ],
+    "curriculum": [
+      {
+        "chinese_name": "",
+        "english_name": "MEng Civil and Environmental Engineering"
+      },
+      {
+        "chinese_name": "工科 土木工程",
+        "english_name": ""
+      }
+    ],
+    "curriculum_count": 2
+  },
+  {
+    "major_id": "71968",
+    "detail_url": "https://m.compassedu.hk/majr/71968",
+    "source_url": "https://m.compassedu.hk/majr/71968",
+    "school_name": "麻省理工学院",
+    "major_name_chinese": "土木与环境工程理学硕士",
+    "major_name_english": "MS Civil and Environmental Engineering",
+    "major_direction": "土木工程",
+    "qs_ranking": 1,
+    "project_category": "",
+    "admission_time": "秋季",
+    "project_duration": "66学分",
+    "tuition": "55510美元/学年",
+    "project_introduction": "【锐评】与MEng项目相比，MIT的CEE MS项目更侧重于学术研究。它为学生提供了深入特定领域进行研究的机会，是通往博士学习的理想桥梁。学生将在导师的指导下完成一篇研究性论文，这对培养独立科研能力至关重要。66学分的设置相比MEng要少，是因为有大量的学分被分配给了研究和论文工作。该项目适合那些对学术研究有浓厚兴趣，并希望在某一特定方向（如环境科学、水文学、交通系统）进行深入探索的申请者。强大的研究背景和清晰的研究规划是申请成功的关键。",
+    "application_requirements": "",
+    "location": "美国",
+    "language_requirements": {
+      "toefl": {
+        "accepted": true,
+        "total_score": null,
+        "sub_scores": "100"
+      },
+      "ielts": {
+        "accepted": true,
+        "total_score": null,
+        "sub_scores": "7.5"
+      }
+    },
+    "gmat_required": false,
+    "gre_required": true,
+    "application_rounds": [
+      {
+        "round": "1",
+        "timeline": "- 2022-12-01"
+      }
+    ],
+    "curriculum": [
+      {
+        "chinese_name": "",
+        "english_name": "MS Civil and Environmental Engineering"
+      },
+      {
+        "chinese_name": "工科 土木工程",
+        "english_name": ""
+      }
+    ],
+    "curriculum_count": 2
+  },
+  {
+    "major_id": "75196",
+    "detail_url": "https://m.compassedu.hk/majr/75196",
+    "source_url": "https://m.compassedu.hk/majr/75196",
+    "school_name": "麻省理工学院",
+    "major_name_chinese": "工商管理硕士",
+    "major_name_english": "MBA",
+    "major_direction": "工商管理",
+    "qs_ranking": 1,
+    "project_category": "STEM 确认",
+    "admission_time": "秋季",
+    "project_duration": "2年",
+    "tuition": "84200美元/年",
+    "project_introduction": "【锐评】MIT Sloan的MBA项目是全球顶级的M7商学院之一，以其在科技、创业和量化分析方面的强大实力而著称。与传统商学院不同，Sloan的文化鼓励动手实践（“Mens et Manus”）和创新精神。其STEM认证的MBA项目对国际学生极具吸引力。毕业生在科技行业、咨询和金融领域都有极强的竞争力。申请过程极为严格，不仅看重GMAT/GRE成绩和工作经验，更强调申请者的领导力潜质、团队合作精神以及与Sloan文化的契合度。高昂的学费是巨大的投资，但其强大的校友网络和职业发展支持为毕业生提供了丰厚的回报。",
+    "application_requirements": "",
+    "location": "美国",
+    "language_requirements": {
+      "toefl": {
+        "accepted": true,
+        "total_score": null,
+        "sub_scores": "90"
+      },
+      "ielts": {
+        "accepted": true,
+        "total_score": null,
+        "sub_scores": null
+      }
+    },
+    "gmat_required": true,
+    "gre_required": true,
+    "application_rounds": [
+      {
+        "round": "1",
+        "timeline": "2024-01-17"
+      },
+      {
+        "round": "2",
+        "timeline": "* 2024-04-08"
+      },
+      {
+        "round": "3",
+        "timeline": "- 2023-09-27"
+      },
+      {
+        "round": "1",
+        "timeline": "2024-01-17"
+      },
+      {
+        "round": "2",
+        "timeline": "* 2024-04-08"
+      }
+    ],
+    "curriculum": [
+      {
+        "chinese_name": "所属学校      麻省理工学院 Massachusetts Institute of Technology     2     1",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "麻省理工学院 Massachusetts Institute of Technology     2     1",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Massachusetts Institute of Technology"
+      }
+    ],
+    "curriculum_count": 3
+  },
+  {
+    "major_id": "71771",
+    "detail_url": "https://m.compassedu.hk/majr/71771",
+    "source_url": "https://m.compassedu.hk/majr/71771",
+    "school_name": "麻省理工学院",
+    "major_name_chinese": "化学工程硕士",
+    "major_name_english": "MS in Chemical Engineering",
+    "major_direction": "化工",
+    "qs_ranking": 1,
+    "project_category": "",
+    "admission_time": "秋季",
+    "project_duration": "",
+    "tuition": "",
+    "project_introduction": "【锐评】MIT的化学工程系常年位居全球榜首，其硕士项目是为培养下一代化工领域的科学家和工程师而设立的。该项目强调基础科学与工程实践的结合，研究方向覆盖生物工程、能源、催化与反应工程等多个前沿领域。这通常是一个研究型学位，需要完成毕业论文，是通往PhD的绝佳跳板。申请难度极高，对申请者的本科GPA、科研经历和推荐信有极高的要求。值得警惕的是，此信息缺乏学制和学费，且申请截止日期陈旧，表明信息可能未及时更新，申请者必须以官网为准。",
+    "application_requirements": "",
+    "location": "美国",
+    "language_requirements": {
+      "toefl": {
+        "accepted": true,
+        "total_score": null,
+        "sub_scores": "100"
+      },
+      "ielts": {
+        "accepted": true,
+        "total_score": null,
+        "sub_scores": null
+      }
+    },
+    "gmat_required": false,
+    "gre_required": true,
+    "application_rounds": [
+      {
+        "round": "1",
+        "timeline": "- 2022-12-15"
+      }
+    ],
+    "curriculum": [
+      {
+        "chinese_name": "所属学校      麻省理工学院 Massachusetts Institute of Technology     2     1",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "麻省理工学院 Massachusetts Institute of Technology     2     1",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Massachusetts Institute of Technology"
+      }
+    ],
+    "curriculum_count": 3
+  },
+  {
+    "major_id": "72113",
+    "detail_url": "https://m.compassedu.hk/majr/72113",
+    "source_url": "https://m.compassedu.hk/majr/72113",
+    "school_name": "麻省理工学院",
+    "major_name_chinese": "运筹学理学硕士",
+    "major_name_english": "MS in Operations Research",
+    "major_direction": "数学",
+    "qs_ranking": 1,
+    "project_category": "",
+    "admission_time": "秋季",
+    "project_duration": "2年",
+    "tuition": "27755美元/学期",
+    "project_introduction": "【锐评】MIT的运筹学研究中心（ORC）是该领域的发源地和世界级领导者。其硕士项目理论与应用并重，课程涵盖优化、随机模型、数据科学等核心领域。该项目非常强调数学和计算建模能力，旨在解决各行各业的复杂决策问题，如供应链管理、航空公司调度、金融工程等。这是一个研究导向的硕士项目，多数毕业生会继续攻读博士学位。对于想在运筹学领域进行深入学术探索的学生而言，这里是理想的选择。申请者需要有极强的数学背景，尤其是在线性代数、概率论和算法方面。",
+    "application_requirements": "",
+    "location": "美国",
+    "language_requirements": {
+      "toefl": {
+        "accepted": true,
+        "total_score": null,
+        "sub_scores": "100"
+      },
+      "ielts": {
+        "accepted": true,
+        "total_score": null,
+        "sub_scores": null
+      }
+    },
+    "gmat_required": false,
+    "gre_required": true,
+    "application_rounds": [
+      {
+        "round": "1",
+        "timeline": "- 2024-12-15"
+      }
+    ],
+    "curriculum": [
+      {
+        "chinese_name": "所属学校      麻省理工学院 Massachusetts Institute of Technology     2     1",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "麻省理工学院 Massachusetts Institute of Technology     2     1",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Massachusetts Institute of Technology"
+      }
+    ],
+    "curriculum_count": 3
+  },
+  {
+    "major_id": "72539",
+    "detail_url": "https://m.compassedu.hk/majr/72539",
+    "source_url": "https://m.compassedu.hk/majr/72539",
+    "school_name": "麻省理工学院",
+    "major_name_chinese": "房地产开发硕士",
+    "major_name_english": "MS in Real Estate Development",
+    "major_direction": "房地产",
+    "qs_ranking": 1,
+    "project_category": "",
+    "admission_time": "秋季",
+    "project_duration": "一年",
+    "tuition": "57,590美元",
+    "project_introduction": "【锐评】MIT的MSRED是全球最顶尖的房地产硕士项目之一，其独特之处在于它并非设在商学院，而是设在建筑与规划学院下，并与经济系、斯隆商学院等紧密合作。这种设置使得项目课程不仅涵盖金融和投资，还深入到设计、城市规划、建筑技术和政策法规等领域，旨在培养具有综合视野的房地产领袖。项目非常强调工作经验，录取的学生背景多元但通常都具备3-5年以上的相关行业经验。对于希望从单纯的金融或开发转型为能够驾驭复杂房地产项目的复合型人才，该项目是绝佳选择。其“Young Leaders”通道为经验较少的优秀申请者提供了机会，但竞争激烈。",
+    "application_requirements": "成功的申请者通常会完成一门学科的本科或研究生学位，作为从事房地产工作的基础。 传统上相关的学科包括：工程、建筑、建筑、规划、经济学、金融、商业和法律。 大多数被录取的学生都有很好的学习成绩，并在相关行业拥有三到五年的专业经验（基本要求最少三到五年工作经验，0-3年工作经验建议申请Young Leaders designation，占录取总数10%左右）。 相关职业包括房地产经纪人、建筑经理、城市规划师、建筑师、商业信贷员、顾问、金融分析师或工程师。 非数学教育背景的申请人应在进入 MSRED 项目之前学习微观经济学课程（先修课，enroll之前完成也可以）。",
+    "location": "美国",
+    "language_requirements": {
+      "toefl": {
+        "accepted": true,
+        "total_score": null,
+        "sub_scores": "100"
+      },
+      "ielts": {
+        "accepted": true,
+        "total_score": null,
+        "sub_scores": "7.5"
+      }
+    },
+    "gmat_required": true,
+    "gre_required": true,
+    "application_rounds": [
+      {
+        "round": "1",
+        "timeline": "- 2023/1/15"
+      }
+    ],
+    "curriculum": [
+      {
+        "chinese_name": "所属学校      麻省理工学院 Massachusetts Institute of Technology     2     1",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "麻省理工学院 Massachusetts Institute of Technology     2     1",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Massachusetts Institute of Technology"
+      }
+    ],
+    "curriculum_count": 3
+  },
+  {
+    "major_id": "73511",
+    "detail_url": "https://m.compassedu.hk/majr/73511",
+    "source_url": "https://m.compassedu.hk/majr/73511",
+    "school_name": "麻省理工学院",
+    "major_name_chinese": "科技政策硕士",
+    "major_name_english": "MS in Technology and Policy",
+    "major_direction": "其他工科",
+    "qs_ranking": 1,
+    "project_category": "STEM 确认",
+    "admission_time": "秋季",
+    "project_duration": "2年",
+    "tuition": "115,180美元",
+    "project_introduction": "【锐评】这是一个独特的交叉学科项目，旨在培养能够理解和解决技术、社会与政策三重交织问题的领导者。它不培养纯粹的工程师或纯粹的政策分析师，而是培养能够在这两者之间架起桥梁的“翻译者”和决策者。学生需要选择一个技术专业方向（如能源、交通、信息技术），同时学习政策分析的核心课程。该项目非常适合拥有强大理工科背景，但职业兴趣在于政府、国际组织、智库或企业战略部门的学生。GRE“非必需”的政策可能意味着招生时更看重申请者的问题意识、相关经验和跨学科潜力。这是一个精英项目，招生规模小，师生比高。",
+    "application_requirements": "正式成绩单邮寄至MIT Technology and Policy Program 77 Massachusetts Avenue, E17-373 Cambridge, MA 02139-4307。 一些学校使用 Parchment 或 National Clearinghouse方式，需要将电子成绩单发送至 ebyrne@mit.edu。",
+    "location": "美国",
+    "language_requirements": {
+      "toefl": {
+        "accepted": true,
+        "total_score": null,
+        "sub_scores": "100"
+      },
+      "ielts": {
+        "accepted": true,
+        "total_score": null,
+        "sub_scores": "7.5"
+      }
+    },
+    "gmat_required": false,
+    "gre_required": false,
+    "application_rounds": [
+      {
+        "round": "1",
+        "timeline": "- 2024-12-15"
+      }
+    ],
+    "curriculum": [
+      {
+        "chinese_name": "所属学校      麻省理工学院 Massachusetts Institute of Technology     2     1",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "麻省理工学院 Massachusetts Institute of Technology     2     1",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Massachusetts Institute of Technology"
+      },
+      {
+        "chinese_name": "正式成绩单邮寄至MIT Technology and Policy Program 77 Massachusetts Avenue, E17-373 Cambridge, MA 02139-4307。 一些学校使用 Parchment 或 National Clearinghouse方式，需要将电子成绩单发送至 ebyrne@mit.edu。",
+        "english_name": ""
+      }
+    ],
+    "curriculum_count": 4
+  },
+  {
+    "major_id": "50126",
+    "detail_url": "https://m.compassedu.hk/majr/50126",
+    "source_url": "https://m.compassedu.hk/majr/50126",
+    "school_name": "帝国理工学院",
+    "major_name_chinese": "科学传播理学硕士",
+    "major_name_english": "MSc Science Communication",
+    "major_direction": "科学传播",
+    "qs_ranking": 2,
+    "project_category": "",
+    "admission_time": "9月",
+    "project_duration": "1年",
+    "tuition": "29700英镑/年",
+    "project_introduction": "【锐评】帝国理工的科学传播项目是该领域的翘楚，旨在培养科学家和工程师向公众、媒体和决策者有效沟通复杂科学议题的能力。项目课程实践性强，涵盖从新闻写作、纪录片制作到博物馆展览策划等多种媒介。它并非一个纯理论的传播学项目，而是要求申请者必须有科学或相关学科背景，目标是培养“懂科学的传播者”。地处伦敦，学生可以接触到BBC、自然历史博物馆、科学博物馆等世界顶级的媒体和科普机构，这是其无可比拟的地理优势。该项目与“科学媒体制作”硕士方向有所不同，本专业更侧重传播理论与策略的结合，而后者更聚焦于媒体技能本身。",
+    "application_requirements": "具有2:1学位，需要科学或科学相关学科背景 申请者可能需要接受面试",
+    "location": "英国",
+    "language_requirements": {
+      "toefl": {
+        "accepted": false,
+        "total_score": 100,
+        "sub_scores": "L:22 | R:22 | W:22 | S:22"
+      },
+      "ielts": {
+        "accepted": false,
+        "total_score": 7,
+        "sub_scores": "L:6.5 | R:6.5 | W:6.5 | S:6.5"
+      }
+    },
+    "gmat_required": false,
+    "gre_required": false,
+    "application_rounds": [
+      {
+        "round": "1",
+        "timeline": "2023-10-02 2024-02-26"
+      }
+    ],
+    "curriculum": [
+      {
+        "chinese_name": "核心实用 Core Practical",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "创意团队项目 Creative Group Project",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "科学媒体表现 Media Representation of Science",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "科学及其社会背景 Science and its Social Contexts",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "纪录片 Documentary Film",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "科学伦理学 Ethics in Science",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "博物馆、遗产和科学 Museums, Heritage and Science",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "故事 Narrative",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "科技创新政策 Science and Innovation Policy",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "数字媒体运动 Digital Media Campaigning",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "展览 Exhibitions",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "无线电广播声音、符号和内涵 Sound, Sign, Meaning in Radio",
+        "english_name": ""
+      }
+    ],
+    "curriculum_count": 12
+  },
+  {
+    "major_id": "50127",
+    "detail_url": "https://m.compassedu.hk/majr/50127",
+    "source_url": "https://m.compassedu.hk/majr/50127",
+    "school_name": "帝国理工学院",
+    "major_name_chinese": "科学媒体制作理学硕士",
+    "major_name_english": "MSc Science Media Production",
+    "major_direction": "科学传播",
+    "qs_ranking": 2,
+    "project_category": "",
+    "admission_time": "9月",
+    "project_duration": "1年",
+    "tuition": "29700英镑/年",
+    "project_introduction": "【锐评】该项目与“科学传播”硕士一脉相承，但更加专注于“制作”层面，即培养学生运用电影、电视、广播和数字媒体进行科学内容创作的实践技能。如果说“科学传播”是培养策略家和沟通者，那么这个项目就是培养“导演”和“制作人”。课程高度实践导向，学生将花费大量时间在工作室和剪辑室，直接上手制作纪录片、播客等作品。同样，它要求申请者具备科学背景，并对媒体制作有强烈的热情和一定的基础。对于希望成为科学纪录片导演、科技播主或在媒体机构担任科学内容制作人的申请者来说，这是一个非常对口和理想的选择。",
+    "application_requirements": "具有2:1学位，需要科学或科学相关学科背景 申请者可能需要接受面试",
+    "location": "英国",
+    "language_requirements": {
+      "toefl": {
+        "accepted": false,
+        "total_score": 100,
+        "sub_scores": "L:22 | R:22 | W:22 | S:22"
+      },
+      "ielts": {
+        "accepted": false,
+        "total_score": 7,
+        "sub_scores": "L:6.5 | R:6.5 | W:6.5 | S:6.5"
+      }
+    },
+    "gmat_required": false,
+    "gre_required": false,
+    "application_rounds": [
+      {
+        "round": "1",
+        "timeline": "2023-10-02 2024-02-26"
+      }
+    ],
+    "curriculum": [
+      {
+        "chinese_name": "核心实用 Core practical",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "记录片 Documentary",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "电影形式概论 Introduction to Film Form",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "电影形式概论",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Introduction to Film Form"
+      },
+      {
+        "chinese_name": "故事 Narrative",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "科学及其社会背景 Science and its Social Context",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "无线电广播声音、符号和内涵 Sounds Signs and Meaning in Radio",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "纪录片制作 Documentary Film Production",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "无线电制作 Radio Production",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "电视制作 Television Production",
+        "english_name": ""
+      }
+    ],
+    "curriculum_count": 11
+  },
+  {
+    "major_id": "50079",
+    "detail_url": "https://m.compassedu.hk/majr/50079",
+    "source_url": "https://m.compassedu.hk/majr/50079",
+    "school_name": "帝国理工学院",
+    "major_name_chinese": "高级计算理学硕士",
+    "major_name_english": "MSc Advanced Computing",
+    "major_direction": "计算机",
+    "qs_ranking": 2,
+    "project_category": "",
+    "admission_time": "9月",
+    "project_duration": "1年",
+    "tuition": "43800英镑/年",
+    "project_introduction": "【锐评】这是一个为计算机科班生设计的“进阶”项目，而非转码项目。其核心价值在于提供计算机科学的深度和广度，允许学生在多个前沿领域进行深入学习和研究。申请者必须具备扎实的计算机本科背景（一等荣誉学位），否则将难以跟上课程的快节奏和高难度。该项目适合两类学生：一类是希望在特定领域（如理论计算机、编译器、系统等）进行深入研究，为攻读博士学位做准备；另一类是希望在一年内快速提升自身技术栈，进入顶级科技公司从事核心研发岗位的优秀本科毕业生。其高昂的学费和极高的录取标准反映了其精英定位。",
+    "application_requirements": "具有一等荣誉学位，需要包含大量计算成分的学科背景",
+    "location": "英国",
+    "language_requirements": {
+      "toefl": {
+        "accepted": false,
+        "total_score": 100,
+        "sub_scores": "L:22 | R:22 | W:22 | S:22"
+      },
+      "ielts": {
+        "accepted": false,
+        "total_score": 7,
+        "sub_scores": "L:6.5 | R:6.5 | W:6.5 | S:6.5"
+      }
+    },
+    "gmat_required": false,
+    "gre_required": false,
+    "application_rounds": [
+      {
+        "round": "1",
+        "timeline": "2024-09-27 2025-06-30"
+      }
+    ],
+    "curriculum": [
+      {
+        "chinese_name": "",
+        "english_name": "MSc Advanced Computing"
+      }
+    ],
+    "curriculum_count": 1
+  },
+  {
+    "major_id": "62383",
+    "detail_url": "https://m.compassedu.hk/majr/62383",
+    "source_url": "https://m.compassedu.hk/majr/62383",
+    "school_name": "帝国理工学院",
+    "major_name_chinese": "人工智能理学硕士",
+    "major_name_english": "MSc Artificial Intelligence",
+    "major_direction": "计算机",
+    "qs_ranking": 2,
+    "project_category": "",
+    "admission_time": "9月",
+    "project_duration": "1年",
+    "tuition": "43800英镑/年",
+    "project_introduction": "【锐评】帝国理工的AI硕士是其计算机系的王牌专业之一，以其理论深度和学术严谨性著称。该项目非常看重申请者的数学功底，明确要求申请者来自数学、物理、工程等包含大量数学内容的学科。课程设置全面，覆盖从符号AI到机器学习、深度学习的各个方面，并特别强调AI的伦理与社会影响。与许多应用型AI项目不同，IC的这个项目更偏向于研究导向，旨在培养能够推动AI领域发展的研究型人才。毕业生无论是继续深造还是进入业界顶级AI Lab都极具竞争力。对于数学背景扎实、立志于深入研究AI核心技术的学生来说，这是英国乃至欧洲最好的选择之一。",
+    "application_requirements": "具有一等荣誉学位，需要数学、物理学、工程学或其他包含大量数学内容的学位背景",
+    "location": "英国",
+    "language_requirements": {
+      "toefl": {
+        "accepted": false,
+        "total_score": 100,
+        "sub_scores": "L:22 | R:22 | W:22 | S:22"
+      },
+      "ielts": {
+        "accepted": false,
+        "total_score": 7,
+        "sub_scores": "L:6.5 | R:6.5 | W:6.5 | S:6.5"
+      }
+    },
+    "gmat_required": false,
+    "gre_required": false,
+    "application_rounds": [
+      {
+        "round": "1",
+        "timeline": "2024-09-27 2025-06-30"
+      }
+    ],
+    "curriculum": [
+      {
+        "chinese_name": "社会道德、隐私、人工智能 Ethics, Privacy, AI in Society",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "社会道德、隐私、人工智能",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "个人报告 Individual Project",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "机器学习导论 Introduction to Machine Learning",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "机器学习导论",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Introduction to Machine Learning"
+      },
+      {
+        "chinese_name": "符号人工智能导论 Introduction to Symbolic Artificial Intelligence",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "符号人工智能导论",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Introduction to Symbolic Artificial Intelligence"
+      },
+      {
+        "chinese_name": "Python编程 Python Programming",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "Python编程",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Python Programming"
+      },
+      {
+        "chinese_name": "软件工程实践与团队项目 Software Engineering Practice and Group Project",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "软件工程实践与团队项目",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Software Engineering Practice and Group Project"
+      },
+      {
+        "chinese_name": "动力系统与深度学习 Dynamical Systems and Deep Learning",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "动力系统与深度学习",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Dynamical Systems and Deep Learning"
+      },
+      {
+        "chinese_name": "机器辩论 Machine Arguing",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "机器学习数学 Maths for Machine Learning",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "机器学习数学",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Maths for Machine Learning"
+      },
+      {
+        "chinese_name": "模态逻辑 Modal Logic",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "优化 Optimisation",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "强化学习 Reinforcement Learning",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "机器人学 Robotics",
+        "english_name": ""
+      }
+    ],
+    "curriculum_count": 26
+  },
+  {
+    "major_id": "75216",
+    "detail_url": "https://m.compassedu.hk/majr/75216",
+    "source_url": "https://m.compassedu.hk/majr/75216",
+    "school_name": "帝国理工学院",
+    "major_name_chinese": "人工智能应用与创新理学硕士",
+    "major_name_english": "MSc Artificial Intelligence Applications and Innovation",
+    "major_direction": "计算机",
+    "qs_ranking": 2,
+    "project_category": "",
+    "admission_time": "9月",
+    "project_duration": "1年",
+    "tuition": "43800英镑/年",
+    "project_introduction": "【锐评】这是一个相对较新且定位独特的AI项目，与楼上偏理论的MSc AI不同，此项目由电子电气工程系（EEE）开设，更侧重于AI技术的“应用与创新”。课程设置体现了其应用导向，如物联网、机器人、医疗影像等，并且包含了创新管理和设计思维等与商业和创业结合的内容。它适合那些希望将AI技术应用于特定行业（如医疗、气候、物联网）并解决实际问题的学生。申请要求同样严格，但对背景的包容性稍广，除了理工科，也欢迎数学经济学、商科等有大量STEM内容背景的学生。对于想成为AI产品经理、AI解决方案架构师或AI领域创业者的学生，这个项目比纯理论的AI项目更为合适。",
+    "application_requirements": "具有一等荣誉学位，需要数学、物理、工程、数学经济学、商业、计算机或其他具有实质性STEM内容的学位背景成功的申请者必须拥有STEM专业的学位，有数学（线性代数）和统计学背景，有Java、Python、C或类似语言的编程经验",
+    "location": "英国",
+    "language_requirements": {
+      "toefl": {
+        "accepted": false,
+        "total_score": 100,
+        "sub_scores": "L:22 | R:22 | W:22 | S:22"
+      },
+      "ielts": {
+        "accepted": false,
+        "total_score": 7,
+        "sub_scores": "L:6.5 | R:6.5 | W:6.5 | S:6.5"
+      }
+    },
+    "gmat_required": false,
+    "gre_required": false,
+    "application_rounds": [
+      {
+        "round": "1",
+        "timeline": "2025-03-27"
+      },
+      {
+        "round": "2",
+        "timeline": "2025-05-15"
+      },
+      {
+        "round": "3",
+        "timeline": "2024-09-27 2025-01-16"
+      },
+      {
+        "round": "1",
+        "timeline": "2025-03-27"
+      },
+      {
+        "round": "2",
+        "timeline": "2025-05-15"
+      }
+    ],
+    "curriculum": [
+      {
+        "chinese_name": "关于人工智能风险和伦理的小组项目 Group Project on AI Ventures and Ethics",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "关于人工智能风险和伦理的小组项目",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "Python和机器学习 Python and Machine Learning",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "Python和机器学习",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Python and Machine Learning"
+      },
+      {
+        "chinese_name": "深度学习 Deep Learning",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "创新管理 Innovation Management",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Innovation Management"
+      },
+      {
+        "chinese_name": "量子人工智能（独立研究） Quantum AI (Independent Study)",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "量子人工智能（独立研究）",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "物联网与应用 Internet of Things and Applications",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "物联网与应用",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Internet of Things and Applications"
+      },
+      {
+        "chinese_name": "机器人技术的基础和创新应用 Fundamentals and Innovative Applications of Robotics",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "机器人技术的基础和创新应用",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Fundamentals and Innovative Applications of Robotics"
+      },
+      {
+        "chinese_name": "医学成像中的可信赖人工智能 Trustworthy Artificial Intelligence in Medical Imaging",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "医学成像中的可信赖人工智能",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Trustworthy Artificial Intelligence in Medical Imaging"
+      },
+      {
+        "chinese_name": "医疗保健中可操作决策的机器学习 Machine Learning for Actionable Decision-Making in Healthcare",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "医疗保健中可操作决策的机器学习",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Machine Learning for Actionable Decision-Making in Healthcare"
+      },
+      {
+        "chinese_name": "流数据的机器学习 Machine Learning for Streamed Data",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "流数据的机器学习",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Machine Learning for Streamed Data"
+      },
+      {
+        "chinese_name": "AI的设计思维 Design Thinking for AI",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "AI的设计思维",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Design Thinking for AI"
+      },
+      {
+        "chinese_name": "应对气候变化的机器学习 Machine Learning for Tackling Climate Change",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "应对气候变化的机器学习",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Machine Learning for Tackling Climate Change"
+      },
+      {
+        "chinese_name": "个人项目/实习 Individual Project / Internship",
+        "english_name": ""
+      }
+    ],
+    "curriculum_count": 32
+  },
+  {
+    "major_id": "50086",
+    "detail_url": "https://m.compassedu.hk/majr/50086",
+    "source_url": "https://m.compassedu.hk/majr/50086",
+    "school_name": "帝国理工学院",
+    "major_name_chinese": "计算理学硕士",
+    "major_name_english": "MSc Computing",
+    "major_direction": "计算机",
+    "qs_ranking": 2,
+    "project_category": "",
+    "admission_time": "9月",
+    "project_duration": "1年",
+    "tuition": "43800英镑/年",
+    "project_introduction": "【锐评】这是帝国理工最负盛名的“转码”项目，也是英国最难申请的计算机硕士项目之一。它的目标群体是那些本科并非计算机科学、但拥有出色数理和逻辑思维能力的学生（如物理、数学、工程等）。课程设计极其紧凑和高效，旨在一年内为学生铺设坚实的计算机科学核心基础（从编程、算法到操作系统），并提供接触前沿领域的机会。由于其高强度和高声誉，毕业生在就业市场上极具竞争力，是进入顶级科技公司的重要通道。申请者需要用本科学业证明自己强大的学习能力和分析能力，对编程的热情和自学经历也是重要的加分项。",
+    "application_requirements": "具有一等学位，不限专业背景（计算或计算机科学除外）",
+    "location": "英国",
+    "language_requirements": {
+      "toefl": {
+        "accepted": false,
+        "total_score": 100,
+        "sub_scores": "L:22 | R:22 | W:22 | S:22"
+      },
+      "ielts": {
+        "accepted": false,
+        "total_score": 7,
+        "sub_scores": "L:6.5 | R:6.5 | W:6.5 | S:6.5"
+      }
+    },
+    "gmat_required": false,
+    "gre_required": false,
+    "application_rounds": [
+      {
+        "round": "1",
+        "timeline": "2024-09-27 2025-06-30"
+      }
+    ],
+    "curriculum": [
+      {
+        "chinese_name": "综合编程实验室 Integrated Programming Laboratory",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "综合编程实验室",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Integrated Programming Laboratory"
+      },
+      {
+        "chinese_name": "C++程序设计概论 Introduction to C++ Programming",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "C++程序设计概论",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Introduction to C++ Programming"
+      },
+      {
+        "chinese_name": "逻辑与人工智能编程 Logic and AI Programming",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "逻辑与人工智能编程",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Logic and AI Programming"
+      },
+      {
+        "chinese_name": "面向对象设计与编程 Object Oriented Design and Programming",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "面向对象设计与编程",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Object Oriented Design and Programming"
+      },
+      {
+        "chinese_name": "操作系统 Operating Systems",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Operating Systems"
+      },
+      {
+        "chinese_name": "算法 Algorithms",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Algorithms"
+      },
+      {
+        "chinese_name": "计算金融 Computational Finance",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Computational Finance"
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Computer Networks and Distributed Systems"
+      },
+      {
+        "chinese_name": "密码学工程 Cryptography Engineering",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "密码学工程",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Cryptography Engineering"
+      },
+      {
+        "chinese_name": "数据分析与概率推理 Data Analysis and Probabilistic Inference",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "数据分析与概率推理",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Data Analysis and Probabilistic Inference"
+      }
+    ],
+    "curriculum_count": 25
+  },
+  {
+    "major_id": "50080",
+    "detail_url": "https://m.compassedu.hk/majr/50080",
+    "source_url": "https://m.compassedu.hk/majr/50080",
+    "school_name": "帝国理工学院",
+    "major_name_chinese": "计算（人工智能与机器学习）理学硕士",
+    "major_name_english": "MSc Computing",
+    "major_direction": "计算机",
+    "qs_ranking": 2,
+    "project_category": "",
+    "admission_time": "9月",
+    "project_duration": "1年",
+    "tuition": "43800英镑/年",
+    "project_introduction": "【锐评】该项目是为已有计算机背景的学生设立的专业方向（Specialist Degree），是“MSc Advanced Computing”项目下的一个细分领域，而非独立的转码项目。它聚焦于AI和机器学习的理论、算法和应用，课程深度远超通用型计算机硕士。申请者除需具备强大的计算机科学背景外，还应在数学（特别是线性代数、概率论和微积分）方面有深厚积累。这是为未来AI科学家和顶尖算法工程师准备的精英项目，旨在培养能够进行原创性研究和开发工作的专业人才。不要将其与对非计算机背景开放的“MSc Computing”转码项目混淆。",
+    "application_requirements": "具有一等荣誉学位，需要包含大量计算成分的学科背景",
+    "location": "英国",
+    "language_requirements": {
+      "toefl": {
+        "accepted": false,
+        "total_score": 100,
+        "sub_scores": "L:22 | R:22 | W:22 | S:22"
+      },
+      "ielts": {
+        "accepted": false,
+        "total_score": 7,
+        "sub_scores": "L:6.5 | R:6.5 | W:6.5 | S:6.5"
+      }
+    },
+    "gmat_required": false,
+    "gre_required": false,
+    "application_rounds": [
+      {
+        "round": "1",
+        "timeline": "2024-09-27 2025-06-30"
+      }
+    ],
+    "curriculum": [
+      {
+        "chinese_name": "",
+        "english_name": "MSc Computing (Artificial Intelligence and Machine Learning)"
+      }
+    ],
+    "curriculum_count": 1
+  },
+  {
+    "major_id": "50081",
+    "detail_url": "https://m.compassedu.hk/majr/50081",
+    "source_url": "https://m.compassedu.hk/majr/50081",
+    "school_name": "帝国理工学院",
+    "major_name_chinese": "计算（管理与金融）理学硕士",
+    "major_name_english": "MSc Computing (Management and Finance)",
+    "major_direction": "计算机",
+    "qs_ranking": 2,
+    "project_category": "",
+    "admission_time": "9月",
+    "project_duration": "1年",
+    "tuition": "43800英镑/年",
+    "project_introduction": "【锐评】这是一个为计算机背景学生打造的、深度融合了计算机科学与金融科技的交叉学科项目。它并非简单的“计算机+金融”课程叠加，而是专注于计算技术在现代金融领域的应用，如算法交易、量化分析、风险管理和区块链。申请者必须具备优秀的计算机本科背景，并对金融行业有浓厚兴趣。毕业生是金融科技（FinTech）行业、投行IT部门和量化对冲基金的理想人选，具备传统金融学生所没有的技术深度。这是一个典型的“Quant Developer”培养项目，旨在填补金融市场对顶尖计算机人才的巨大需求。",
+    "application_requirements": "具有一等荣誉学位，需要包含大量计算成分的学科背景",
+    "location": "英国",
+    "language_requirements": {
+      "toefl": {
+        "accepted": false,
+        "total_score": 100,
+        "sub_scores": "L:22 | R:22 | W:22 | S:22"
+      },
+      "ielts": {
+        "accepted": false,
+        "total_score": 7,
+        "sub_scores": "L:6.5 | R:6.5 | W:6.5 | S:6.5"
+      }
+    },
+    "gmat_required": false,
+    "gre_required": false,
+    "application_rounds": [
+      {
+        "round": "1",
+        "timeline": "2024-09-27 2025-06-30"
+      }
+    ],
+    "curriculum": [
+      {
+        "chinese_name": "计算金融学 Computational Finance",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "计算金融学",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Computational Finance"
+      },
+      {
+        "chinese_name": "",
+        "english_name": "MSc Computing Science (Specialist) Individual Project"
+      },
+      {
+        "chinese_name": "仿真与建模 Simulation and Modelling",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "系统性能工程 System Performance Engineering",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "系统性能工程",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "System Performance Engineering"
+      },
+      {
+        "chinese_name": "运筹学 Operations Research",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "隐私工程 Privacy Engineering",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Privacy Engineering"
+      },
+      {
+        "chinese_name": "强化学习 Reinforcement Learning",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "复杂性 Complexity",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "分布式账本原理 Principles of Distributed Ledgers",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "分布式账本原理",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Principles of Distributed Ledgers"
+      },
+      {
+        "chinese_name": "计算优化 Computational Optimisation",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "逻辑基础学习 Logic-Based Learning",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "逻辑基础学习",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "图形 Graphics",
+        "english_name": ""
+      }
+    ],
+    "curriculum_count": 20
+  },
+  {
+    "major_id": "50083",
+    "detail_url": "https://m.compassedu.hk/majr/50083",
+    "source_url": "https://m.compassedu.hk/majr/50083",
+    "school_name": "帝国理工学院",
+    "major_name_chinese": "计算（安全与可靠性）理学硕士",
+    "major_name_english": "MSc Computing (Security and Reliability)",
+    "major_direction": "计算机",
+    "qs_ranking": 2,
+    "project_category": "",
+    "admission_time": "9月",
+    "project_duration": "1年",
+    "tuition": "43800英镑/年",
+    "project_introduction": "【锐评】此专业方向精准地切入了当前计算机领域最热门且人才缺口巨大的网络安全赛道。作为计算机科班生的进阶项目，它要求申请者具备扎实的计算机系统和网络基础。课程内容不仅包括网络安全、密码学等防御性技术，还深入到软件验证、并发系统、分布式算法等确保系统可靠性的核心领域，构建了一个“大安全”的知识体系。毕业生是各大科技公司、金融机构和安全厂商争夺的网络安全专家和系统架构师。对于有志于成为“白帽子”或系统可靠性工程师的学生，这是一个理论深度与实践价值兼具的顶级项目。",
+    "application_requirements": "具有一等荣誉学位，需要包含大量计算成分的学科背景",
+    "location": "英国",
+    "language_requirements": {
+      "toefl": {
+        "accepted": false,
+        "total_score": 100,
+        "sub_scores": "L:22 | R:22 | W:22 | S:22"
+      },
+      "ielts": {
+        "accepted": false,
+        "total_score": 7,
+        "sub_scores": "L:6.5 | R:6.5 | W:6.5 | S:6.5"
+      }
+    },
+    "gmat_required": false,
+    "gre_required": false,
+    "application_rounds": [
+      {
+        "round": "1",
+        "timeline": "2024-09-27 2025-06-30"
+      }
+    ],
+    "curriculum": [
+      {
+        "chinese_name": "",
+        "english_name": "MSc Computing Science (Specialist) Individual Project"
+      },
+      {
+        "chinese_name": "网络与网络安全 Network and Web Security",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "网络与网络安全",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "系统性能工程 System Performance Engineering",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "系统性能工程",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "System Performance Engineering"
+      },
+      {
+        "chinese_name": "编程语言类型系统 Type Systems for Programming Languages",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "编程语言类型系统",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Type Systems for Programming Languages"
+      },
+      {
+        "chinese_name": "可扩展软件验证 Scalable Software Verification",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "可扩展软件验证",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Scalable Software Verification"
+      },
+      {
+        "chinese_name": "并发进程 Concurrent Processes",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "隐私工程 Privacy Engineering",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Privacy Engineering"
+      },
+      {
+        "chinese_name": "逻辑学习 Logic-Based Learning",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "制图法 Graphics",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "自定义计算 Custom Computing",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "自定义计算",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Custom Computing"
+      },
+      {
+        "chinese_name": "机器人学 Robotics",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "运筹学 Operations Research",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "分布式算法 Distributed Algorithms",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "分布式算法",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Distributed Algorithms"
+      }
+    ],
+    "curriculum_count": 25
+  },
+  {
+    "major_id": "50084",
+    "detail_url": "https://m.compassedu.hk/majr/50084",
+    "source_url": "https://m.compassedu.hk/majr/50084",
+    "school_name": "帝国理工学院",
+    "major_name_chinese": "计算（软件工程）理学硕士",
+    "major_name_english": "MSc Computing (Software Engineering)",
+    "major_direction": "计算机",
+    "qs_ranking": 2,
+    "project_category": "",
+    "admission_time": "9月",
+    "project_duration": "1年",
+    "tuition": "43800英镑/年",
+    "project_introduction": "【锐评】此专业方向专注于培养高级软件工程师和系统架构师。它不仅仅是关于编程，更侧重于大型、复杂和可靠软件系统的设计、开发、验证和维护。课程将深入探讨软件工程的理论、方法和工具，如敏捷开发、模型检测、程序分析等。对于希望从普通“码农”成长为能够领导复杂项目、确保软件质量的“软件工程师”的计算机科班生来说，这是一个理想的进阶选择。帝国理工在该领域的强大声誉和行业联系，为毕业生进入世界顶级科技公司担任核心软件工程职位提供了坚实的保障。",
+    "application_requirements": "具有一等荣誉学位，需要包含大量计算成分的学科背景",
+    "location": "英国",
+    "language_requirements": {
+      "toefl": {
+        "accepted": false,
+        "total_score": 100,
+        "sub_scores": "L:22 | R:22 | W:22 | S:22"
+      },
+      "ielts": {
+        "accepted": false,
+        "total_score": 7,
+        "sub_scores": "L:6.5 | R:6.5 | W:6.5 | S:6.5"
+      }
+    },
+    "gmat_required": false,
+    "gre_required": false,
+    "application_rounds": [
+      {
+        "round": "1",
+        "timeline": "2024-09-27 2025-06-30"
+      }
+    ],
+    "curriculum": [
+      {
+        "chinese_name": "",
+        "english_name": "MSc Computing (Software Engineering)"
+      }
+    ],
+    "curriculum_count": 1
+  },
+  {
+    "major_id": "50085",
+    "detail_url": "https://m.compassedu.hk/majr/50085",
+    "source_url": "https://m.compassedu.hk/majr/50085",
+    "school_name": "帝国理工学院",
+    "major_name_chinese": "计算机（视觉运算与机器人学）理学硕士",
+    "major_name_english": "MSc Computing (Visual Computing and Robotics)",
+    "major_direction": "计算机",
+    "qs_ranking": 2,
+    "project_category": "",
+    "admission_time": "9月",
+    "project_duration": "1年",
+    "tuition": "43800英镑/年",
+    "project_introduction": "【锐评】这是一个专注于计算机科学中最“看得见、摸得着”的前沿领域的专业方向。它结合了计算机视觉、计算机图形学和机器人学三大紧密相关的学科，旨在让机器能够感知、理解和与物理世界互动。帝国理工在这些领域拥有世界一流的实验室（如Dyson机器人实验室）。课程将涵盖从图像处理、3D重建到机器人运动规划、强化学习等硬核技术。毕业生是AR/VR、自动驾驶、智能制造、医疗影像等热门行业的理想人选。申请者不仅需要强大的编程和算法能力，还需要坚实的数学基础，尤其是在几何和线性代数方面。",
+    "application_requirements": "具有一等荣誉学位，需要包含大量计算成分的学科背景",
+    "location": "英国",
+    "language_requirements": {
+      "toefl": {
+        "accepted": false,
+        "total_score": 100,
+        "sub_scores": "L:22 | R:22 | W:22 | S:22"
+      },
+      "ielts": {
+        "accepted": false,
+        "total_score": 7,
+        "sub_scores": "L:6.5 | R:6.5 | W:6.5 | S:6.5"
+      }
+    },
+    "gmat_required": false,
+    "gre_required": false,
+    "application_rounds": [
+      {
+        "round": "1",
+        "timeline": "2024-09-27 2025-06-30"
+      }
+    ],
+    "curriculum": [
+      {
+        "chinese_name": "",
+        "english_name": "MSc Computing (Visual Computing and Robotics)"
+      }
+    ],
+    "curriculum_count": 1
+  },
+  {
+    "major_id": "50090",
+    "detail_url": "https://m.compassedu.hk/majr/50090",
+    "source_url": "https://m.compassedu.hk/majr/50090",
+    "school_name": "帝国理工学院",
+    "major_name_chinese": "模拟与数字集成电路设计理学硕士",
+    "major_name_english": "MSc Analogue and Digital Integrated Circuit Design",
+    "major_direction": "电子工程",
+    "qs_ranking": 2,
+    "project_category": "",
+    "admission_time": "9月",
+    "project_duration": "1年",
+    "tuition": "42900英镑/年",
+    "project_introduction": "【锐评】这是一个非常硬核且高度专业化的项目，专注于集成电路（IC）设计，即芯片设计。课程同时覆盖模拟和数字电路，旨在培养能够应对复杂片上系统（SoC）设计挑战的专业工程师。在当前全球“缺芯”和半导体产业竞争白热化的背景下，该专业的价值和就业前景极为突出。帝国理工在微电子领域的实力雄厚，能为学生提供先进的设计工具（EDA）和实践机会。申请门槛极高，要求申请者必须有扎实的电气/电子工程背景，并对半导体物理、电路理论和信号处理有深入理解。这是一个为立志成为芯片设计工程师的学生量身打造的精英项目。",
+    "application_requirements": "具有一等荣誉学位（总分至少达到75%），需要电气/电子工程或相关学科背景（包含大量电气/电子工程成分）",
+    "location": "英国",
+    "language_requirements": {
+      "toefl": {
+        "accepted": false,
+        "total_score": 100,
+        "sub_scores": "L:22 | R:22 | W:22 | S:22"
+      },
+      "ielts": {
+        "accepted": false,
+        "total_score": 7,
+        "sub_scores": "L:6.5 | R:6.5 | W:6.5 | S:6.5"
+      }
+    },
+    "gmat_required": false,
+    "gre_required": false,
+    "application_rounds": [
+      {
+        "round": "1",
+        "timeline": "2025-03-27"
+      },
+      {
+        "round": "2",
+        "timeline": "2025-05-15"
+      },
+      {
+        "round": "3",
+        "timeline": "2024-09-27 2025-01-16"
+      },
+      {
+        "round": "1",
+        "timeline": "2025-03-27"
+      },
+      {
+        "round": "2",
+        "timeline": "2025-05-15"
+      }
+    ],
+    "curriculum": [
+      {
+        "chinese_name": "模拟集成电路和系统 Analogue Integrated Circuits and Systems",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "模拟集成电路和系统",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Analogue Integrated Circuits and Systems"
+      },
+      {
+        "chinese_name": "全定制集成电路设计 Full-Custom Integrated Circuit Design",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "全定制集成电路设计",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Full-Custom Integrated Circuit Design"
+      },
+      {
+        "chinese_name": "数字信号处理与数字滤波器 Digital Signal Processing and Digital Filters",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "面向工程师的高性能计算 High Performance Computing for Engineers",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "面向工程师的高性能计算",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "High Performance Computing for Engineers"
+      },
+      {
+        "chinese_name": "微波技术 Microwave Technology",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Microwave Technology"
+      },
+      {
+        "chinese_name": "光通信 Optical Communication",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "高级数字系统设计 Advanced Digital System Design",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "高级数字系统设计",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Advanced Digital System Design"
+      },
+      {
+        "chinese_name": "模拟信号处理 Analogue Signal Processing",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "高级电子设备 Advanced Electronic Devices",
+        "english_name": ""
+      }
+    ],
+    "curriculum_count": 18
+  },
+  {
+    "major_id": "50091",
+    "detail_url": "https://m.compassedu.hk/majr/50091",
+    "source_url": "https://m.compassedu.hk/majr/50091",
+    "school_name": "帝国理工学院",
+    "major_name_chinese": "通信与信号处理理学硕士",
+    "major_name_english": "MSc Communications and Signal Processing",
+    "major_direction": "电子工程",
+    "qs_ranking": 2,
+    "project_category": "",
+    "admission_time": "9月",
+    "project_duration": "1年",
+    "tuition": "42900英镑/年",
+    "project_introduction": "【锐评】该项目聚焦于现代信息技术的两大基石：通信系统与信号处理。随着5G/6G、物联网和人工智能的飞速发展，对该领域专业人才的需求持续旺盛。帝国理工在此领域实力顶尖，课程覆盖了从物理层通信理论、无线通信到数字图像/语音处理、机器学习等前沿内容。项目理论性强，对申请者的数学背景（特别是概率论、随机过程和线性代数）有很高要求。毕业生主要去向为顶级通信设备商（如华为、爱立信）、芯片公司（如高通、ARM）和互联网公司的音视频算法部门。这是一个技术含量高、就业前景广阔的经典EE项目。",
+    "application_requirements": "具有一等荣誉学位（总分至少达到75%），需要电气/电子工程或相关学科背景（包含大量电气/电子工程成分）",
+    "location": "英国",
+    "language_requirements": {
+      "toefl": {
+        "accepted": false,
+        "total_score": 100,
+        "sub_scores": "L:22 | R:22 | W:22 | S:22"
+      },
+      "ielts": {
+        "accepted": false,
+        "total_score": 7,
+        "sub_scores": "L:6.5 | R:6.5 | W:6.5 | S:6.5"
+      }
+    },
+    "gmat_required": false,
+    "gre_required": false,
+    "application_rounds": [
+      {
+        "round": "1",
+        "timeline": "2025-03-27"
+      },
+      {
+        "round": "2",
+        "timeline": "2025-05-15"
+      },
+      {
+        "round": "3",
+        "timeline": "2024-09-27 2025-01-16"
+      },
+      {
+        "round": "1",
+        "timeline": "2025-03-27"
+      },
+      {
+        "round": "2",
+        "timeline": "2025-05-15"
+      }
+    ],
+    "curriculum": [
+      {
+        "chinese_name": "数字信号处理与数字滤波器 Digital Signal Processing and Digital Filters",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "高级传播理论 Advanced Communication Theory",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "高级传播理论",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Advanced Communication Theory"
+      },
+      {
+        "chinese_name": "概率论与随机过程 Probability and Stochastic Processes",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "概率论与随机过程",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Probability and Stochastic Processes"
+      },
+      {
+        "chinese_name": "自适应信号处理与机器智能 Adaptive Signal Processing and Machine Intelligence",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "通信与信号处理实验室 Communications and signal processing LAB",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "通信与信号处理实验室",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "通信：物理层 Communications: Physical Layer",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "通信：物理层",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "计算传感与成像 Computational Sensing and Imaging",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "计算传感与成像",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "密码学与编码理论 Cryptography and Coding Theory",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "密码学与编码理论",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Cryptography and Coding Theory"
+      },
+      {
+        "chinese_name": "数字图像处理 Digital Image Processing",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "分布式优化与学习 Distributed Optimisation and Learning",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "信息论 Information Theory",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Information Theory"
+      },
+      {
+        "chinese_name": "量子信息与后量子密码学 Quantum Information and Post-Quantum Cryptography",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "射频子系统 Radio Frequency Subsystems",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "射频子系统",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Radio Frequency Subsystems"
+      },
+      {
+        "chinese_name": "语音处理 Speech Processing",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "大维度数据处理专题 Topics in Large Dimensional Data Processing",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "大维度数据处理专题",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Topics in Large Dimensional Data Processing"
+      },
+      {
+        "chinese_name": "交通理论与排队系统 Traffic Theory and Queueing Systems",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "交通理论与排队系统",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Traffic Theory and Queueing Systems"
+      },
+      {
+        "chinese_name": "小波、表示学习及其应用 Wavelets, Representation Learning and their Applications",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "小波、表示学习及其应用",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Wavelets, Representation Learning and their Applications"
+      },
+      {
+        "chinese_name": "无线通信与优化 Wireless Communications and Optimisation",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "研究项目 Research Project",
+        "english_name": ""
+      }
+    ],
+    "curriculum_count": 37
+  },
+  {
+    "major_id": "50092",
+    "detail_url": "https://m.compassedu.hk/majr/50092",
+    "source_url": "https://m.compassedu.hk/majr/50092",
+    "school_name": "帝国理工学院",
+    "major_name_chinese": "控制与优化理学硕士",
+    "major_name_english": "MSc Control and Optimisation",
+    "major_direction": "电子工程",
+    "qs_ranking": 2,
+    "project_category": "",
+    "admission_time": "9月",
+    "project_duration": "1年",
+    "tuition": "42900英镑/年",
+    "project_introduction": "【锐评】这是一个数学味道极浓的EE项目，专注于控制理论与优化算法，是许多现代工程系统的核心，从机器人、无人机、自动驾驶到电网调度和金融建模无不涉及。该项目理论深度极深，课程包含大量高级数学内容，对申请者的数学能力是极大的考验。它不适合想做硬件电路或通信的传统EE学生，而更适合那些对系统建模、算法设计和理论分析有浓厚兴趣的学生。毕业生既可以向学术界发展，攻读PhD，也可以进入高科技行业从事核心算法和系统优化的工作。这是一个门槛高、专业性强、但应用前景极为广阔的硬核专业。",
+    "application_requirements": "具有一等荣誉学位（总分至少达到75%），需要电气/电子工程或相关学科背景（包含大量电气/电子工程成分）",
+    "location": "英国",
+    "language_requirements": {
+      "toefl": {
+        "accepted": false,
+        "total_score": 100,
+        "sub_scores": "L:22 | R:22 | W:22 | S:22"
+      },
+      "ielts": {
+        "accepted": false,
+        "total_score": 7,
+        "sub_scores": "L:6.5 | R:6.5 | W:6.5 | S:6.5"
+      }
+    },
+    "gmat_required": false,
+    "gre_required": false,
+    "application_rounds": [
+      {
+        "round": "1",
+        "timeline": "2025-03-27"
+      },
+      {
+        "round": "2",
+        "timeline": "2025-05-15"
+      },
+      {
+        "round": "3",
+        "timeline": "2024-09-27 2025-01-16"
+      },
+      {
+        "round": "1",
+        "timeline": "2025-03-27"
+      },
+      {
+        "round": "2",
+        "timeline": "2025-05-15"
+      }
+    ],
+    "curriculum": [
+      {
+        "chinese_name": "C1实验室 C1 Lab",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "C1实验室",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "控制工程 Control Engineering",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Control Engineering"
+      },
+      {
+        "chinese_name": "线性多变量控制系统设计 Design of Linear Multivariable Control Systems",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "线性多变量控制系统设计",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Design of Linear Multivariable Control Systems"
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Discrete-time Systems and Computer Control"
+      },
+      {
+        "chinese_name": "估计与故障检测 Estimation and Fault Detection",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "优化 Optimisation",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "预测控制 Predictive Control",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "非线性系统的稳定性与控制 Stability and Control of Non-linear Systems",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "非线性系统的稳定性与控制",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Stability and Control of Non-linear Systems"
+      },
+      {
+        "chinese_name": "系统识别 Systems Identification",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Systems Identification"
+      },
+      {
+        "chinese_name": "编码理论 Coding Theory",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Coding Theory"
+      },
+      {
+        "chinese_name": "离散事件系统 Discrete-Event Systems",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "离散事件系统",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Discrete-Event Systems"
+      },
+      {
+        "chinese_name": "博弈论 Game Theory",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Game Theory"
+      },
+      {
+        "chinese_name": "信息论 Information Theory",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Information Theory"
+      },
+      {
+        "chinese_name": "信号与系统数学 Mathematics for Signals and Systems",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "信号与系统数学",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Mathematics for Signals and Systems"
+      },
+      {
+        "chinese_name": "模式识别 Pattern Recognition",
+        "english_name": ""
+      }
+    ],
+    "curriculum_count": 29
+  },
+  {
+    "major_id": "75221",
+    "detail_url": "https://m.compassedu.hk/majr/75221",
+    "source_url": "https://m.compassedu.hk/majr/75221",
+    "school_name": "帝国理工学院",
+    "major_name_chinese": "传感器系统工程理学硕士",
+    "major_name_english": "MSc Sensor Systems Engineering",
+    "major_direction": "电子工程",
+    "qs_ranking": 2,
+    "project_category": "",
+    "admission_time": "9月",
+    "project_duration": "1年",
+    "tuition": "43800英镑/年",
+    "project_introduction": "【锐评】这是一个非常聚焦且应用驱动的项目，专注于构成物联网（IoT）、智能设备和自动化系统“五官”的传感器技术。课程内容涵盖了从传感器物理、微机电系统（MEMS）到传感器网络和信号处理的全链路知识。该项目实践性很强，旨在培养能够设计、开发和部署复杂传感器系统的工程师。在万物互联的时代，无论是消费电子、自动驾驶、智慧医疗还是工业自动化，对传感器系统专家的需求都日益增长。对于拥有电子工程或物理背景，并希望在物联网或智能硬件领域发展的学生，这是一个非常有前景和针对性的选择。",
+    "application_requirements": "具有一等荣誉学位，需要电气和电子工程、物理或相关学科背景",
+    "location": "英国",
+    "language_requirements": {
+      "toefl": {
+        "accepted": false,
+        "total_score": 100,
+        "sub_scores": "L:22 | R:22 | W:22 | S:22"
+      },
+      "ielts": {
+        "accepted": false,
+        "total_score": 7,
+        "sub_scores": "L:6.5 | R:6.5 | W:6.5 | S:6.5"
+      }
+    },
+    "gmat_required": false,
+    "gre_required": false,
+    "application_rounds": [
+      {
+        "round": "1",
+        "timeline": "2025-03-27"
+      },
+      {
+        "round": "2",
+        "timeline": "2025-05-15"
+      },
+      {
+        "round": "3",
+        "timeline": "2024-09-27 2025-01-16"
+      },
+      {
+        "round": "1",
+        "timeline": "2025-03-27"
+      },
+      {
+        "round": "2",
+        "timeline": "2025-05-15"
+      }
+    ],
+    "curriculum": [
+      {
+        "chinese_name": "传感器 Sensors",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "高级仪器 Advanced instrumentation",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "传感器系统和网络 Sensor systems and networks",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "传感器系统和网络",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Sensor systems and networks"
+      },
+      {
+        "chinese_name": "微机电系统工程 Microelectro-mechanical systems",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "微机电系统工程",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Microelectro-mechanical systems"
+      },
+      {
+        "chinese_name": "传感器系统实验室 Laboratory in Sensor Systems",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "传感器系统实验室",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Laboratory in Sensor Systems"
+      },
+      {
+        "chinese_name": "通信：物理层 Communications: Physical Layer",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "通信：物理层",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "物理成像系统 Physical Imaging Systems",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "物理成像系统",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Physical Imaging Systems"
+      },
+      {
+        "chinese_name": "模拟集成电路与系统 Analogue Integrated Circuits and Systems",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "模拟集成电路与系统",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Analogue Integrated Circuits and Systems"
+      },
+      {
+        "chinese_name": "生物电子学 Biomedical Electronics",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "生物电子学",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "最优化 Optimisation",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "计算传感与成像 Computational Sensing and Imaging",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "计算传感与成像",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "数字信号处理和数字滤波器 Digital Signal Processing and Digital Filters",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "自适应信号处理与机器智能 Adaptive Signal Processing and Machine Intelligence",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "模拟信号处理 Analogue Signal Processing",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "高性能模拟电子学 High Performance Analogue Electronics",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "信息论 Information Theory",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Information Theory"
+      }
+    ],
+    "curriculum_count": 30
+  },
+  {
+    "major_id": "62989",
+    "detail_url": "https://m.compassedu.hk/majr/62989",
+    "source_url": "https://m.compassedu.hk/majr/62989",
+    "school_name": "帝国理工学院",
+    "major_name_chinese": "应用机器学习理学硕士",
+    "major_name_english": "MSc Applied Machine Learning",
+    "major_direction": "电气工程",
+    "qs_ranking": 2,
+    "project_category": "",
+    "admission_time": "9月",
+    "project_duration": "1年",
+    "tuition": "43800英镑/年",
+    "project_introduction": "【锐评】该项目由电子电气工程系（EEE）开设，其核心定位是“应用”。与计算机系偏理论的AI硕士不同，此项目更侧重于将机器学习技术应用于解决工程领域的实际问题，如信号处理、计算机视觉和机器人技术。它专为具有EE或相关工程背景的学生设计，旨在培养他们成为能将ML算法落地的工程师，而非算法理论的研究者。录取要求明确指向EE背景，并为有丰富工作经验的申请者提供了变通路径，体现了其对实践能力的重视。对于想在自己的工程领域内应用AI技术实现职业突破的申请者而言，这是一个目标非常明确且对口的项目。",
+    "application_requirements": "具有一等荣誉学位（总分至少达到75%），需要电气/电子工程或相关学科背景（包含大量电气/电子工程成分） 当申请者不符合入学要求，但具备至少3年相关工作经验时，研究生招生导师可以特殊情况录取",
+    "location": "英国",
+    "language_requirements": {
+      "toefl": {
+        "accepted": false,
+        "total_score": 100,
+        "sub_scores": "L:22 | R:22 | W:22 | S:22"
+      },
+      "ielts": {
+        "accepted": false,
+        "total_score": 7,
+        "sub_scores": "L:6.5 | R:6.5 | W:6.5 | S:6.5"
+      }
+    },
+    "gmat_required": false,
+    "gre_required": false,
+    "application_rounds": [
+      {
+        "round": "1",
+        "timeline": "2025-03-27"
+      },
+      {
+        "round": "2",
+        "timeline": "2025-05-15"
+      },
+      {
+        "round": "3",
+        "timeline": "2024-09-27 2025-01-16"
+      },
+      {
+        "round": "1",
+        "timeline": "2025-03-27"
+      },
+      {
+        "round": "2",
+        "timeline": "2025-05-15"
+      }
+    ],
+    "curriculum": [
+      {
+        "chinese_name": "机器学习 Machine Learning",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Machine Learning"
+      },
+      {
+        "chinese_name": "深度学习 Deep Learning",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "实验室应用机器学习 Laboratory in Applied Machine Learning",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "实验室应用机器学习",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Laboratory in Applied Machine Learning"
+      },
+      {
+        "chinese_name": "应用机器学习个人项目 Individual Project in Applied Machine Learning",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "应用机器学习个人项目",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Individual Project in Applied Machine Learning"
+      },
+      {
+        "chinese_name": "人工智能 Artificial Intelligence",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Artificial Intelligence"
+      },
+      {
+        "chinese_name": "数字信号处理与数字滤波器 Digital Signal Processing and Digital Filters",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "人类-机器人学中心 Human-Centered Robotics",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "模式识别 Pattern Recognition",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "概率与随机过程 Probability and Stochastic Processes",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "概率与随机过程",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Probability and Stochastic Processes"
+      },
+      {
+        "chinese_name": "大维度数据处理课题 Topics in Large Dimensional Data Processing",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "大维度数据处理课题",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Topics in Large Dimensional Data Processing"
+      },
+      {
+        "chinese_name": "自适应信号处理与机器智能 Adaptive Signal Processing and Machine Intelligence",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "工程师高性能计算 High Performance Computing for Engineers",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "工程师高性能计算",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "High Performance Computing for Engineers"
+      },
+      {
+        "chinese_name": "机器视觉选题 Selected Topics in Computer Vision",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "多智能体系统自组织 Self-Organising Multi-Agent Systems",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "多智能体系统自组织",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Self-Organising Multi-Agent Systems"
+      },
+      {
+        "chinese_name": "语音处理 Speech Processing",
+        "english_name": ""
+      }
+    ],
+    "curriculum_count": 29
+  },
+  {
+    "major_id": "50093",
+    "detail_url": "https://m.compassedu.hk/majr/50093",
+    "source_url": "https://m.compassedu.hk/majr/50093",
+    "school_name": "帝国理工学院",
+    "major_name_chinese": "未来电网理学硕士",
+    "major_name_english": "MSc Future Power Networks",
+    "major_direction": "电气工程",
+    "qs_ranking": 2,
+    "project_category": "",
+    "admission_time": "9月",
+    "project_duration": "1年",
+    "tuition": "42900英镑/年",
+    "project_introduction": "【锐评】这是一个紧密贴合全球能源转型趋势的高度专业化项目。它并非传统的电力系统硕士，而是聚焦于解决可再生能源并网、智能电网技术、储能系统和电力市场经济学等前沿挑战。课程内容非常硬核，涉及高压直流输电（HVDC）、智能电网技术等关键领域。对于拥有强大电气工程背景，并立志投身于新能源和下一代电网建设的学生来说，该项目是英国乃至欧洲的顶级选择。毕业生是国家电网公司、能源巨头、新能源企业和专业咨询公司急需的专业人才。",
+    "application_requirements": "具有一等荣誉学位（总分至少达到75%），需要电气/电子工程或相关学科背景（包含大量电气/电子工程成分）",
+    "location": "英国",
+    "language_requirements": {
+      "toefl": {
+        "accepted": false,
+        "total_score": 100,
+        "sub_scores": "L:22 | R:22 | W:22 | S:22"
+      },
+      "ielts": {
+        "accepted": false,
+        "total_score": 7,
+        "sub_scores": "L:6.5 | R:6.5 | W:6.5 | S:6.5"
+      }
+    },
+    "gmat_required": false,
+    "gre_required": false,
+    "application_rounds": [
+      {
+        "round": "1",
+        "timeline": "2025-03-27"
+      },
+      {
+        "round": "2",
+        "timeline": "2025-05-15"
+      },
+      {
+        "round": "3",
+        "timeline": "2024-09-27 2025-01-16"
+      },
+      {
+        "round": "1",
+        "timeline": "2025-03-27"
+      },
+      {
+        "round": "2",
+        "timeline": "2025-05-15"
+      }
+    ],
+    "curriculum": [
+      {
+        "chinese_name": "直流输电技术与控制 HVDC Technology and Control",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "直流输电技术与控制",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "HVDC Technology and Control"
+      },
+      {
+        "chinese_name": "智能电网技术的作用和价值 Role and Value of Smart Grid Technologies",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "智能电网技术的作用和价值",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "电力系统专题 Selected Topics in Power Systems",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "电力系统专题",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Selected Topics in Power Systems"
+      },
+      {
+        "chinese_name": "数字信号处理与数字滤波器 Digital Signal Processing and Digital Filters",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "优化 Optimisation",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "电力系统经济学 Power System Economics",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "电力系统经济学",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Power System Economics"
+      },
+      {
+        "chinese_name": "概率与随机过程 Probability and Stochastic Processes",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "概率与随机过程",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Probability and Stochastic Processes"
+      },
+      {
+        "chinese_name": "非线性系统的稳定性与控制 Stability and Control of Non-linear Systems",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "非线性系统的稳定性与控制",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Stability and Control of Non-linear Systems"
+      },
+      {
+        "chinese_name": "系统识别 Systems Identification",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Systems Identification"
+      },
+      {
+        "chinese_name": "小波及其应用 Wavelets and Applications",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "小波及其应用",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Wavelets and Applications"
+      },
+      {
+        "chinese_name": "交通理论与排队系统 Traffic Theory and Queueing Systems",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "交通理论与排队系统",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Traffic Theory and Queueing Systems"
+      },
+      {
+        "chinese_name": "可持续电力系统 Sustainable Electrical Systems",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "可持续电力系统",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Sustainable Electrical Systems"
+      }
+    ],
+    "curriculum_count": 30
+  },
+  {
+    "major_id": "50117",
+    "detail_url": "https://m.compassedu.hk/majr/50117",
+    "source_url": "https://m.compassedu.hk/majr/50117",
+    "school_name": "帝国理工学院",
+    "major_name_chinese": "商业经济与战略理学硕士",
+    "major_name_english": "MSc Economics and Strategy for Business",
+    "major_direction": "经济",
+    "qs_ranking": 2,
+    "project_category": "",
+    "admission_time": "9月",
+    "project_duration": "1年",
+    "tuition": "42500英镑/年",
+    "project_introduction": "【锐评】这是帝国理工商学院的王牌项目之一，完美结合了经济学的严谨分析与商学院的战略思维。它并非纯理论的经济学硕士，而是高度应用导向，旨在培养能够运用经济学工具解决实际商业问题的专才。项目的量化要求很高，申请者需要有扎实的经济学和数学基础。虽然GMAT/GRE非强制，但强烈建议提交，这 фактически 提高了录取门槛。毕业生是顶级咨询公司（尤其是经济咨询）、企业战略部门和金融机构的理想人选。对于想进入咨询行业的经济或商科背景学生，这是一个极具竞争力的选择。",
+    "application_requirements": "具有一等或2:1学位，需要经济学、商业或金融学科背景，至少包含微观和宏观经济学入门课程学习背景，以及定量主题的知识（特别是微积分、统计学和线性代数） 不要求GMAT，但均衡的GMAT成绩将有助于申请，GMAT百分位排名至少需要达到55%，如果参加了GMAT Exam (10th Edition)成绩需要至少达到600（当前平均分为666） 具备GRE成绩（定量部分159分+）也将有助于申请，强烈建议定量背景较弱的申请者提交GMAT或GRE 该课程是为应届和近期毕业生设计的，具备3年以上工作经验的申请者将根据具体情况予以考虑 需要有一个经过充分研究的职业规划，包含明确的短期和长期目标",
+    "location": "英国",
+    "language_requirements": {
+      "toefl": {
+        "accepted": false,
+        "total_score": 100,
+        "sub_scores": "L:22 | R:22 | W:22 | S:22"
+      },
+      "ielts": {
+        "accepted": false,
+        "total_score": 7,
+        "sub_scores": "L:6.5 | R:6.5 | W:6.5 | S:6.5"
+      }
+    },
+    "gmat_required": false,
+    "gre_required": false,
+    "application_rounds": [
+      {
+        "round": "1",
+        "timeline": "2026-01-07"
+      },
+      {
+        "round": "2",
+        "timeline": "2026-03-11"
+      },
+      {
+        "round": "3",
+        "timeline": "2026-04-29"
+      },
+      {
+        "round": "4",
+        "timeline": "2025-08-20 2025-09-28"
+      },
+      {
+        "round": "1",
+        "timeline": "2026-01-07"
+      },
+      {
+        "round": "2",
+        "timeline": "2026-03-11"
+      },
+      {
+        "round": "3",
+        "timeline": "2026-04-29"
+      }
+    ],
+    "curriculum": [
+      {
+        "chinese_name": "会计 Accounting",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Accounting"
+      },
+      {
+        "chinese_name": "应用经济学和商业分析 Analytics for Applied Economics and Business",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "应用经济学和商业分析",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Analytics for Applied Economics and Business"
+      },
+      {
+        "chinese_name": "商业经济学 Business Economics",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "商业经济学",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Business Economics"
+      },
+      {
+        "chinese_name": "商业模拟练习 Business Simulation Exercise",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "公司金融 Corporate Finance",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Corporate Finance"
+      },
+      {
+        "chinese_name": "企业战略 Corporate Strategy",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "数据、工具和证据 Data, Tools and Evidence",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "数据、工具和证据",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Data, Tools and Evidence"
+      },
+      {
+        "chinese_name": "数字经济学与数字战略 Digital Economics and Digital Strategy",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "数字经济学与数字战略",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Digital Economics and Digital Strategy"
+      },
+      {
+        "chinese_name": "经济学与创新战略 Economics and Strategy for Innovation",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "经济学与创新战略",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Economics and Strategy for Innovation"
+      },
+      {
+        "chinese_name": "能源经济与战略 Energy Economics and Strategy",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "能源经济与战略",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Energy Economics and Strategy"
+      },
+      {
+        "chinese_name": "ESB报告 ESB Report",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "全球战略 Global Strategy",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "信息、激励和合同 Information, Incentives and Contracts",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "商业宏观经济学 Macroeconomics for Business",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "商业宏观经济学",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Macroeconomics for Business"
+      },
+      {
+        "chinese_name": "风险管理 Risk Management",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Risk Management"
+      }
+    ],
+    "curriculum_count": 32
+  },
+  {
+    "major_id": "74787",
+    "detail_url": "https://m.compassedu.hk/majr/74787",
+    "source_url": "https://m.compassedu.hk/majr/74787",
+    "school_name": "帝国理工学院",
+    "major_name_chinese": "清洁技术创新理学硕士",
+    "major_name_english": "MSc Cleantech Innovation",
+    "major_direction": "环境工程",
+    "qs_ranking": 2,
+    "project_category": "",
+    "admission_time": "10月",
+    "project_duration": "1年",
+    "tuition": "42900英镑/年",
+    "project_introduction": "【锐评】这是一个高度跨学科和创业导向的精英项目，其核心并非传统的环境工程，而是“创新与商业化”。课程设置围绕一个长达一年的“清洁技术创新项目”展开，从构思、设计、原型制作到商业模式和融资路演，完整模拟了创业全过程。项目对申请者背景的包容性很强，不仅欢迎理工科学生，也鼓励有设计、商业背景并对可持续发展有极大热情的申请者。它旨在培养下一代气候科技领域的创始人和领导者，而非单纯的技术专家。对于怀有绿色创业梦想的学生，这是一个无与伦比的平台。",
+    "application_requirements": "具有2:1学位，要求科学、技术或工程学科背景学校鼓励设计工程、建筑和工业设计领域的申请学校也欢迎未持有科学、技术或工程学科学位的，但具有2:1学位且满足以下一项或多项条件的申请者： 对可持续发展和工程的真正热情超越了学术研究，并通过各种有影响力的课外项目得到证明 在初创企业或企业环境中表现出卓越的领导能力 有明显的创新记录 通过在以下任何领域获得奖项：设计工程、工程、化学、化学工程、环境研究、设计、可持续发展和科学、气候科学申请者需要接受面试,所有面试将通过电子平台（如MS Teams或zoom）进行，时间为10分钟",
+    "location": "英国",
+    "language_requirements": {
+      "toefl": {
+        "accepted": false,
+        "total_score": 100,
+        "sub_scores": "L:22 | R:22 | W:22 | S:22"
+      },
+      "ielts": {
+        "accepted": false,
+        "total_score": 7,
+        "sub_scores": "L:6.5 | R:6.5 | W:6.5 | S:6.5"
+      }
+    },
+    "gmat_required": false,
+    "gre_required": false,
+    "application_rounds": [
+      {
+        "round": "1",
+        "timeline": "2025-03-27"
+      },
+      {
+        "round": "2",
+        "timeline": "2025-05-15"
+      },
+      {
+        "round": "3",
+        "timeline": "2024-09-27 2025-01-16"
+      },
+      {
+        "round": "1",
+        "timeline": "2025-03-27"
+      },
+      {
+        "round": "2",
+        "timeline": "2025-05-15"
+      }
+    ],
+    "curriculum": [
+      {
+        "chinese_name": "清洁技术创新项目第 1 部分：构思、设计方法和原型制作 Cleantech Innovation Project Part 1: Ideation, Design Methods & Prototyping",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "清洁技术创新项目第 1 部分：构思、设计方法和原型制作",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Cleantech Innovation Project Part 1: Ideation, Design Methods & Prototyping"
+      },
+      {
+        "chinese_name": "清洁技术创新者的气候变化 Climate Change for Cleantech Innovators",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "清洁技术创新者的气候变化",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "清洁技术创新项目第 2 部分：商业模式、客户发现和推介 Cleantech Innovation Project Part 2: Business Model & Customer Discovery & Pitch",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "清洁技术创新项目第 2 部分：商业模式、客户发现和推介",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "为清洁技术企业家设计工程工具 Design Engineering Tools for Cleantech Entrepreneurs",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "为清洁技术企业家设计工程工具",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Design Engineering Tools for Cleantech Entrepreneurs"
+      },
+      {
+        "chinese_name": "清洁技术创新项目第 3 部分：高级原型设计和资产创建 Cleantech Innovation Project Part 3: Advanced Prototyping & Asset Creation",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "清洁技术创新项目第 3 部分：高级原型设计和资产创建",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "清洁技术创新的生命周期评价和社会影响 LCA and Social Impact for Cleantech Innovations",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "清洁技术创新的生命周期评价和社会影响",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "温室驻地项目 Greenhouse Residency Project",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "负责任的设计工程和设计创新 Responsible Design Engineering and Design Innovation",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "负责任的设计工程和设计创新",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Responsible Design Engineering and Design Innovation"
+      },
+      {
+        "chinese_name": "数据到产品 Data to Product",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "数据到产品",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Data to Product"
+      },
+      {
+        "chinese_name": "纳米设计工程 Nano Design Engineering",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "纳米设计工程",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Nano Design Engineering"
+      },
+      {
+        "chinese_name": "可持续资源管理 Sustainable Resource Management",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "可持续资源管理",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Sustainable Resource Management"
+      },
+      {
+        "chinese_name": "视觉系统设计 Design of Visual Systems",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "视觉系统设计",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Design of Visual Systems"
+      },
+      {
+        "chinese_name": "视觉系统设计 Design for Additive Manufacturing",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Design for Additive Manufacturing"
+      }
+    ],
+    "curriculum_count": 32
+  },
+  {
+    "major_id": "50116",
+    "detail_url": "https://m.compassedu.hk/majr/50116",
+    "source_url": "https://m.compassedu.hk/majr/50116",
+    "school_name": "帝国理工学院",
+    "major_name_chinese": "气候变化、管理与金融理学硕士",
+    "major_name_english": "MSc Climate Change, Management and Finance",
+    "major_direction": "金融",
+    "qs_ranking": 2,
+    "project_category": "",
+    "admission_time": "9月",
+    "project_duration": "1年",
+    "tuition": "42500英镑/年",
+    "project_introduction": "【锐评】这是一个开创性的交叉学科项目，精准地把握了ESG（环境、社会和治理）和可持续金融这一时代风口。项目由商学院和格兰瑟姆气候变化研究所联合开设，确保了其在金融、管理和气候科学三个领域的专业度和权威性。它旨在培养复合型人才，既要懂金融工具，也要理解气候科学。申请门槛极高，尤其看重申请者的量化背景。毕业生是金融界的新宠，在可持续投资、影响力基金、碳交易和企业ESG战略等领域具有无与伦比的竞争力，职业前景非常光明。",
+    "application_requirements": "具有一等或2:1学位，需要定量学科背景，例如金融、会计、经济、数学、工程、科学、商业 定量经验通常应该包括高级微积分、概率、统计和线性代数等主题 工作经验不是必需的，但学校也希望看到申请者在学术和专业环境中参与了与气候和环境相关的项目和活动 项目不需要GMAT，但会增加申请的权重。对于GMAT第十版考试，分数需要在第90百分位。同样，如果参加GRE考试，分数需要在90百分位。分数的有效期为自预约日期起的五年内。GMAT或GRE是强烈推荐给没有多少学位背景的候选人，以加强他们对这个竞争激烈的项目的申请。 需要有一个经过充分研究的职业规划，包含明确的短期和长期目标",
+    "location": "英国",
+    "language_requirements": {
+      "toefl": {
+        "accepted": false,
+        "total_score": 100,
+        "sub_scores": "L:22 | R:22 | W:22 | S:22"
+      },
+      "ielts": {
+        "accepted": false,
+        "total_score": 7,
+        "sub_scores": "L:6.5 | R:6.5 | W:6.5 | S:6.5"
+      }
+    },
+    "gmat_required": false,
+    "gre_required": false,
+    "application_rounds": [
+      {
+        "round": "1",
+        "timeline": "2026-01-07"
+      },
+      {
+        "round": "2",
+        "timeline": "2026-03-11"
+      },
+      {
+        "round": "3",
+        "timeline": "2026-04-29"
+      },
+      {
+        "round": "4",
+        "timeline": "2025-08-20 2025-09-28"
+      },
+      {
+        "round": "1",
+        "timeline": "2026-01-07"
+      },
+      {
+        "round": "2",
+        "timeline": "2026-03-11"
+      },
+      {
+        "round": "3",
+        "timeline": "2026-04-29"
+      }
+    ],
+    "curriculum": [
+      {
+        "chinese_name": "商业经济、气候变化和环境 Business Economics, Climate Change and the Environment",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "商业经济、气候变化和环境",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Business Economics, Climate Change and the Environment"
+      },
+      {
+        "chinese_name": "变化管理和领导力 Change Management and Leadership",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "变化管理和领导力",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Change Management and Leadership"
+      },
+      {
+        "chinese_name": "清洁技术创新和投资 Clean Tech Innovation and Investment",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "清洁技术创新和投资",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "气候变化和治理 Climate Change and Governance",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "气候变化、管理和金融报告 Climate Change, Management and Finance Report",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "气候变化、管理和金融报告",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Climate Change, Management and Finance Report"
+      },
+      {
+        "chinese_name": "气候金融 Climate Finance",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Climate Finance"
+      },
+      {
+        "chinese_name": "咨询项目 Consulting Project",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "企业融资与碳融资 Corporate Finance and Carbon Finance",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Corporate Finance and Carbon Finance"
+      },
+      {
+        "chinese_name": "能源业务与战略 Energy Business and Strategy",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "财务和碳核算与报告 Financial and Carbon Accounting and Reporting",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Financial and Carbon Accounting and Reporting"
+      },
+      {
+        "chinese_name": "气候变化影响和应对 Impacts and Adaptation to Climate Change",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "营销与可持续发展 Marketing and Sustainability",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Marketing and Sustainability"
+      },
+      {
+        "chinese_name": "缓解气候变化 Mitigating Climate Change",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "定量方法 Quantitative Methods",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Quantitative Methods"
+      },
+      {
+        "chinese_name": "风险管理和气候变化 Risk Management and Climate Change",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "风险管理和气候变化",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Risk Management and Climate Change"
+      }
+    ],
+    "curriculum_count": 29
+  },
+  {
+    "major_id": "67742",
+    "detail_url": "https://m.compassedu.hk/majr/67742",
+    "source_url": "https://m.compassedu.hk/majr/67742",
+    "school_name": "帝国理工学院",
+    "major_name_chinese": "保护科学与实践理学硕士",
+    "major_name_english": "MSc Conservation Science and Practice",
+    "major_direction": "环境工程",
+    "qs_ranking": 2,
+    "project_category": "",
+    "admission_time": "9月",
+    "project_duration": "1年",
+    "tuition": "33100英镑/年",
+    "project_introduction": "【锐评】该项目的核心特色在于“科学”与“实践”的紧密结合。它不仅教授生态学和生物多样性科学，更强调如何将科学知识应用于解决现实世界中的保护问题，课程包含项目管理、决策制定等实用技能。项目对申请者背景的开放性（不限专业）是一大亮点，旨在吸引不同领域的有志之士共同应对复杂的保护挑战。对于希望进入世界自然基金会（WWF）、国际自然保护联盟（IUCN）等国际保护组织或政府环境部门工作的学生，这是一个非常理想的培训项目，它培养的是未来的保护项目领导者，而不仅仅是科学家。",
+    "application_requirements": "具有2:1学位，不限专业背景，优先考虑科学、工程或社会科学学科，具备相关行业经验也可能会被考虑",
+    "location": "英国",
+    "language_requirements": {
+      "toefl": {
+        "accepted": false,
+        "total_score": 100,
+        "sub_scores": "L:22 | R:22 | W:22 | S:22"
+      },
+      "ielts": {
+        "accepted": false,
+        "total_score": 7,
+        "sub_scores": "L:6.5 | R:6.5 | W:6.5 | S:6.5"
+      }
+    },
+    "gmat_required": false,
+    "gre_required": false,
+    "application_rounds": [
+      {
+        "round": "1",
+        "timeline": "2025-03-27"
+      },
+      {
+        "round": "2",
+        "timeline": "2025-05-15"
+      },
+      {
+        "round": "3",
+        "timeline": "2024-09-27 2025-01-16"
+      },
+      {
+        "round": "1",
+        "timeline": "2025-03-27"
+      },
+      {
+        "round": "2",
+        "timeline": "2025-05-15"
+      }
+    ],
+    "curriculum": [
+      {
+        "chinese_name": "生物多样性保护的过去、现在与未来概论 Introduction to the past, present and future of biodiversity conservation",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "生物多样性保护的过去、现在与未来概论",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Introduction to the past, present and future of biodiversity conservation"
+      },
+      {
+        "chinese_name": "探索社会生态系统的复杂性 Navigating the complexities of social-ecological systems",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "探索社会生态系统的复杂性",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Navigating the complexities of social-ecological systems"
+      },
+      {
+        "chinese_name": "跟踪和理解结果与影响   Tracking and understanding outcomes and impacts",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "制定有效决策 Making effective decisions",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "研究方法 Research methods",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Research methods"
+      },
+      {
+        "chinese_name": "保护案例研究 Conservation case studies",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "项目管理与建立伙伴关系 Project management and building partnerships",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "项目管理与建立伙伴关系",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Project management and building partnerships"
+      },
+      {
+        "chinese_name": "推理与判断 Inference and estimation",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "研究项目 Research Project",
+        "english_name": ""
+      }
+    ],
+    "curriculum_count": 16
+  },
+  {
+    "major_id": "50065",
+    "detail_url": "https://m.compassedu.hk/majr/50065",
+    "source_url": "https://m.compassedu.hk/majr/50065",
+    "school_name": "帝国理工学院",
+    "major_name_chinese": "环境工程理学硕士",
+    "major_name_english": "MSc Environmental Engineering",
+    "major_direction": "环境工程",
+    "qs_ranking": 2,
+    "project_category": "",
+    "admission_time": "9月",
+    "project_duration": "1年",
+    "tuition": "42900英镑/年",
+    "project_introduction": "【锐评】这是一个经典的、以解决技术问题为导向的环境工程项目。它与偏政策或管理的同类项目有显著区别，其核心是培养学生运用工程原理设计和实施环境污染控制方案的能力，课程涵盖水处理、空气污染控制、固废管理等硬核技术领域。该项目隶属于土木与环境工程系，非常看重申请者的工程和数理背景。毕业生是环境咨询公司、工程公司和政府环保部门的技术骨干。值得注意的是，该项目雅思要求为6.5，相较于商学院和计算机系的项目略低，但专业门槛丝毫不低。",
+    "application_requirements": "具有2:1学位，需要土木工程、自然科学、地球科学或其他数学学科背景 需要适当的数学基础，例如A-level数学Grade A或B 不符合所列学术要求但具备丰富相关行业经验的申请者在完成“特殊资格考试”（SQE）后可能会被例外录取",
+    "location": "英国",
+    "language_requirements": {
+      "toefl": {
+        "accepted": false,
+        "total_score": 92,
+        "sub_scores": "L:20 | R:20 | W:20 | S:20"
+      },
+      "ielts": {
+        "accepted": false,
+        "total_score": 6.5,
+        "sub_scores": "L:6 | R:6 | W:6 | S:6"
+      }
+    },
+    "gmat_required": false,
+    "gre_required": false,
+    "application_rounds": [
+      {
+        "round": "1",
+        "timeline": "2025-03-27"
+      },
+      {
+        "round": "2",
+        "timeline": "2025-05-15"
+      },
+      {
+        "round": "3",
+        "timeline": "2024-09-27 2025-01-16"
+      },
+      {
+        "round": "1",
+        "timeline": "2025-03-27"
+      },
+      {
+        "round": "2",
+        "timeline": "2025-05-15"
+      }
+    ],
+    "curriculum": [
+      {
+        "chinese_name": "高级水和废水处理 Advanced Water and Wastewater Treatment",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "空气污染控制 Air Pollution Control",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "环境工程师化学 Chemistry for Environmental Engineers",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "环境工程师化学",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Chemistry for Environmental Engineers"
+      },
+      {
+        "chinese_name": "控制工程 Containment Engineering",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Containment Engineering"
+      },
+      {
+        "chinese_name": "土地和地下水污染 Contaminated Land and Groundwater",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "设计环境项目 Design Project Environmental",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "设计环境项目",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Design Project Environmental"
+      },
+      {
+        "chinese_name": "环境分析 Environmental Analysis",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Environmental Analysis"
+      },
+      {
+        "chinese_name": "环境流体力学 Environmental Fluid Mechanics",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "环境管理和决策 Environmental Management and Decision Making",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "环境管理和决策",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Environmental Management and Decision Making"
+      },
+      {
+        "chinese_name": "发展中国家环境管理 Environmental Management in Developing Countries",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "发展中国家环境管理",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Environmental Management in Developing Countries"
+      },
+      {
+        "chinese_name": "水信息学 Hydroinformatics",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "数学和统计建模 Mathematical and Statistical Modelling",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "数学和统计建模",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "环境工程微生物学 Microbiology for Environmental Engineering",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "环境工程微生物学",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Microbiology for Environmental Engineering"
+      },
+      {
+        "chinese_name": "研究论文 Research Dissertation",
+        "english_name": ""
+      }
+    ],
+    "curriculum_count": 27
+  },
+  {
+    "major_id": "74786",
+    "detail_url": "https://m.compassedu.hk/majr/74786",
+    "source_url": "https://m.compassedu.hk/majr/74786",
+    "school_name": "帝国理工学院",
+    "major_name_chinese": "环境工程与数据科学理学硕士",
+    "major_name_english": "MSc Environmental Engineering with Data Science",
+    "major_direction": "环境工程",
+    "qs_ranking": 2,
+    "project_category": "",
+    "admission_time": "9月",
+    "project_duration": "1年",
+    "tuition": "42900英镑/年",
+    "project_introduction": "【锐评】该项目是传统环境工程的现代化升级版，其最大亮点是将数据科学（机器学习、统计建模）作为核心工具融入环境问题的解决中。这使得毕业生不仅具备环境工程的专业知识，还掌握了处理和分析海量环境数据的能力，这是一个极具前瞻性的技能组合。在智慧城市、气候变化模拟、污染溯源等领域，这种跨学科人才的需求正急剧增长。对于数理基础扎实，且对编程和数据分析有浓厚兴趣的工程或理科学生，这是一个能够让你在就业市场上脱颖而出的前沿项目。",
+    "application_requirements": "具有一等荣誉学位，需要具有土木工程、自然科学、地球科学或其他数学学科背景 申请者必须有数学背景，包括代数和多元微积分 不符合所列学术要求但具有丰富相关行业经验的申请人在完成“特殊资格考试”（SQE）后可能会被例外录取",
+    "location": "英国",
+    "language_requirements": {
+      "toefl": {
+        "accepted": false,
+        "total_score": 92,
+        "sub_scores": "L:20 | R:20 | W:20 | S:20"
+      },
+      "ielts": {
+        "accepted": false,
+        "total_score": 6.5,
+        "sub_scores": "L:6 | R:6 | W:6 | S:6"
+      }
+    },
+    "gmat_required": false,
+    "gre_required": false,
+    "application_rounds": [
+      {
+        "round": "1",
+        "timeline": "2025-03-27"
+      },
+      {
+        "round": "2",
+        "timeline": "2025-05-15"
+      },
+      {
+        "round": "3",
+        "timeline": "2024-09-27 2025-01-16"
+      },
+      {
+        "round": "1",
+        "timeline": "2025-03-27"
+      },
+      {
+        "round": "2",
+        "timeline": "2025-05-15"
+      }
+    ],
+    "curriculum": [
+      {
+        "chinese_name": "环境流体力学 Environmental Fluid Mechanics",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "统计建模 Statistical Modelling",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "城市水文与城市排水 Urban Hydrology and Urban Drainage",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "机器学习 Machine Learning",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Machine Learning"
+      },
+      {
+        "chinese_name": "环境工程化学与微生物学 Chemistry and Microbiology for Environmental Engineering",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "环境工程化学与微生物学",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Chemistry and Microbiology for Environmental Engineering"
+      },
+      {
+        "chinese_name": "受污染的土地和地下水 Contaminated Land and Groundwater",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "设计项目：数据科学-环境 Design Project: Data Science – Environmental",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "设计项目：数据科学-环境",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "Design Project: Data Science – Environmental",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "供水和分配系统 Water Supply and Distribution Systems",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "供水和分配系统",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Water Supply and Distribution Systems"
+      },
+      {
+        "chinese_name": "水和废水处理 Water and Wastewater Treatment",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "可持续资源管理 Sustainable Resource Management",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "可持续资源管理",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Sustainable Resource Management"
+      },
+      {
+        "chinese_name": "数据工程 Data Engineering",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Data Engineering"
+      },
+      {
+        "chinese_name": "环境建模和数据分析 Environmental Modelling and Data Analysis",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "环境建模和数据分析",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Environmental Modelling and Data Analysis"
+      },
+      {
+        "chinese_name": "研究项目 Research project",
+        "english_name": ""
+      }
+    ],
+    "curriculum_count": 25
+  },
+  {
+    "major_id": "50053",
+    "detail_url": "https://m.compassedu.hk/majr/50053",
+    "source_url": "https://m.compassedu.hk/majr/50053",
+    "school_name": "帝国理工学院",
+    "major_name_chinese": "环境技术理学硕士",
+    "major_name_english": "MSc Environmental Technology",
+    "major_direction": "环境工程",
+    "qs_ranking": 2,
+    "project_category": "",
+    "admission_time": "9月",
+    "project_duration": "1年",
+    "tuition": "33100英镑/年",
+    "project_introduction": "【锐评】这是一个历史悠久、声誉卓著的旗舰项目。其最大的特点是“广度”和“选择性”：学生在第一学期学习覆盖环境科学、政策、法律、经济学的核心课程，之后根据兴趣选择一个专业方向（如能源政策、环境资源管理等）进行深入学习。这种结构使其成为一个理想的平台，适合不同背景（文理工商皆可）的学生进入环境领域。它培养的是能够从多维度理解和解决复杂环境问题的通才和管理者，而非单一领域的技术专家。对于职业目标是环境咨询、政策分析或企业可持续发展部门的申请者来说，这是一个极佳的选择。",
+    "application_requirements": "具有2:1学位，不限专业背景 优先考虑科学、工程或社会科学学科，但其他学科领域也会被考虑",
+    "location": "英国",
+    "language_requirements": {
+      "toefl": {
+        "accepted": false,
+        "total_score": 100,
+        "sub_scores": "L:22 | R:22 | W:22 | S:22"
+      },
+      "ielts": {
+        "accepted": false,
+        "total_score": 7,
+        "sub_scores": "L:6.5 | R:6.5 | W:6.5 | S:6.5"
+      }
+    },
+    "gmat_required": false,
+    "gre_required": false,
+    "application_rounds": [
+      {
+        "round": "1",
+        "timeline": "2025-03-27"
+      },
+      {
+        "round": "2",
+        "timeline": "2025-05-15"
+      },
+      {
+        "round": "3",
+        "timeline": "2024-09-27 2025-01-16"
+      },
+      {
+        "round": "1",
+        "timeline": "2025-03-27"
+      },
+      {
+        "round": "2",
+        "timeline": "2025-05-15"
+      }
+    ],
+    "curriculum": [
+      {
+        "chinese_name": "核心环境技术 Core Environmental Technology",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "核心环境技术",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Core Environmental Technology"
+      },
+      {
+        "chinese_name": "研究项目 Research Project",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "商业和环境 Business and the Environment",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "能源政策 Energy Policy",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "环境资源管理 Environmental Resource Management",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "环境资源管理",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Environmental Resource Management"
+      },
+      {
+        "chinese_name": "环境分析和管理 Environmental Analysis and Management",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "环境分析和管理",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Environmental Analysis and Management"
+      },
+      {
+        "chinese_name": "环境经济和政策 Environmental Economics and Policy",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "环境经济和政策",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Environmental Economics and Policy"
+      },
+      {
+        "chinese_name": "全球环境变化与政策 Global Environmental Change and Policy",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "综合水管理 Integrated Water Management",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "综合水管理",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Integrated Water Management"
+      },
+      {
+        "chinese_name": "城市可持续环境 Urban Sustainable Environments",
+        "english_name": ""
+      }
+    ],
+    "curriculum_count": 20
+  },
+  {
+    "major_id": "50118",
+    "detail_url": "https://m.compassedu.hk/majr/50118",
+    "source_url": "https://m.compassedu.hk/majr/50118",
+    "school_name": "帝国理工学院",
+    "major_name_chinese": "金融学理学硕士",
+    "major_name_english": "MSc Finance",
+    "major_direction": "金融",
+    "qs_ranking": 2,
+    "project_category": "",
+    "admission_time": "9月",
+    "project_duration": "1年",
+    "tuition": "47500英镑/年",
+    "project_introduction": "【锐评】作为欧洲最顶尖的金融硕士项目之一，IC商学院的MSc Finance是为顶级金融机构量身打造的人才输送管道。项目极度量化，对申请者的数学和分析能力有极高要求，课程涵盖金融理论、计量经济学和衍生品定价等硬核内容。其最大的优势在于伦敦的地理位置和强大的校友网络，为学生提供了无与伦比的实习和就业机会。录取竞争异常激烈，录取的学生普遍拥有顶尖大学的量化背景。虽然学费高昂，但其毕业生在投行、资管和对冲基金等领域的惊人就业率和薪酬水平，使其成为一项高回报的投资。这是一个目标明确，直指金融金字塔顶端的项目。",
+    "application_requirements": "具有一等或2:1学位，需要高度定量学科背景，例如数学、工程、经济、金融或科学 申请者应该精通概率、微积分、矩阵代数和实分析 强烈建议申请者进行相关的实习和工作实践 不要求GMAT，但均衡的GMAT成绩将有助于申请，GMAT百分位排名至少需要达到55%，如果参加了GMAT Exam (10th Edition)成绩需要至少达到600（当前平均分为666） 具备GRE成绩（定量部分159分+）也将有助于申请，强烈建议定量背景较弱的申请者提交GMAT或GRE 需要有一个经过充分研究的职业规划，包含明确的短期和长期目标",
+    "location": "英国",
+    "language_requirements": {
+      "toefl": {
+        "accepted": false,
+        "total_score": 100,
+        "sub_scores": "L:22 | R:22 | W:22 | S:22"
+      },
+      "ielts": {
+        "accepted": false,
+        "total_score": 7,
+        "sub_scores": "L:6.5 | R:6.5 | W:6.5 | S:6.5"
+      }
+    },
+    "gmat_required": false,
+    "gre_required": false,
+    "application_rounds": [
+      {
+        "round": "1",
+        "timeline": "2026-01-07"
+      },
+      {
+        "round": "2",
+        "timeline": "2026-03-11"
+      },
+      {
+        "round": "3",
+        "timeline": "2026-04-29"
+      },
+      {
+        "round": "4",
+        "timeline": "2025-08-20 2025-09-28"
+      },
+      {
+        "round": "1",
+        "timeline": "2026-01-07"
+      },
+      {
+        "round": "2",
+        "timeline": "2026-03-11"
+      },
+      {
+        "round": "3",
+        "timeline": "2026-04-29"
+      }
+    ],
+    "curriculum": [
+      {
+        "chinese_name": "会计入门 Accounting Primer",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Accounting Primer"
+      },
+      {
+        "chinese_name": "R语言金融应用 Applications of R for Finance",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "R语言金融应用",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Applications of R for Finance"
+      },
+      {
+        "chinese_name": "商业评估 Business Valuation",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "公司金融 Corporate Finance",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Corporate Finance"
+      },
+      {
+        "chinese_name": "衍生品 Derivatives",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "金融道德与专业标准 Ethics and Professional Standards in Finance",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "金融道德与专业标准",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Ethics and Professional Standards in Finance"
+      },
+      {
+        "chinese_name": "财务职业入门 Finance Careers Primer",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Finance Careers Primer"
+      },
+      {
+        "chinese_name": "金融计量经济学 Financial Econometrics",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "金融计量经济学",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "金融建模 Financial Modelling",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "国际体验之旅 International Experience Trip",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "投资与投资组合管理 Investments and Portfolio Management",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "投资与投资组合管理",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Investments and Portfolio Management"
+      },
+      {
+        "chinese_name": "宏观金融 Macro Finance",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Macro Finance"
+      },
+      {
+        "chinese_name": "市场与证券 Markets and Securities",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "市场与证券",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "金融数学 Mathematics for Finance",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Mathematics for Finance"
+      },
+      {
+        "chinese_name": "金融业 The Finance Industry",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "The Finance Industry"
+      }
+    ],
+    "curriculum_count": 29
+  },
+  {
+    "major_id": "50119",
+    "detail_url": "https://m.compassedu.hk/majr/50119",
+    "source_url": "https://m.compassedu.hk/majr/50119",
+    "school_name": "帝国理工学院",
+    "major_name_chinese": "金融与会计理学硕士",
+    "major_name_english": "MSc Finance and Accounting",
+    "major_direction": "金融",
+    "qs_ranking": 2,
+    "project_category": "",
+    "admission_time": "9月",
+    "project_duration": "1年",
+    "tuition": "47500英镑/年",
+    "project_introduction": "【锐评】该项目与纯金融硕士的核心区别在于“会计”的深度融合。它不仅教授金融市场的理论和工具，更强调如何通过财务报表分析来进行企业估值和投资决策。这使得其毕业生在需要深度基本面分析的领域，如投资银行的公司金融部（IBD）、私募股权（PE）、风险投资（VC）和股票研究部门，具有独特的竞争优势。项目同样要求极强的量化背景，但培养出的学生技能组合更偏向价值投资和企业分析，而非量化交易。对于希望进入买方或投行核心部门的学生而言，这是一个比纯金融项目更具针对性的选择。",
+    "application_requirements": "具有一等或2:1学位，需要定量学科背景，例如金融、会计、经济、数学、工程、科学或商业 申请者应该精通概率、微积分、矩阵代数和实分析 不要求GMAT，但均衡的GMAT成绩将有助于申请，GMAT百分位排名至少需要达到55%，如果参加了GMAT Exam (10th Edition)成绩需要至少达到600（当前平均分为666） 具备GRE成绩（定量部分159分+）也将有助于申请，强烈建议定量背景较弱的申请者提交GMAT或GRE 需要有一个经过充分研究的职业规划，包含明确的短期和长期目标",
+    "location": "英国",
+    "language_requirements": {
+      "toefl": {
+        "accepted": false,
+        "total_score": 100,
+        "sub_scores": "L:22 | R:22 | W:22 | S:22"
+      },
+      "ielts": {
+        "accepted": false,
+        "total_score": 7,
+        "sub_scores": "L:6.5 | R:6.5 | W:6.5 | S:6.5"
+      }
+    },
+    "gmat_required": false,
+    "gre_required": false,
+    "application_rounds": [
+      {
+        "round": "1",
+        "timeline": "2026-01-07"
+      },
+      {
+        "round": "2",
+        "timeline": "2026-03-11"
+      },
+      {
+        "round": "3",
+        "timeline": "2026-04-29"
+      },
+      {
+        "round": "4",
+        "timeline": "2025-08-20 2025-09-28"
+      },
+      {
+        "round": "1",
+        "timeline": "2026-01-07"
+      },
+      {
+        "round": "2",
+        "timeline": "2026-03-11"
+      },
+      {
+        "round": "3",
+        "timeline": "2026-04-29"
+      }
+    ],
+    "curriculum": [
+      {
+        "chinese_name": "会计与估价 Accounting and Valuation",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "会计与估价",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Accounting and Valuation"
+      },
+      {
+        "chinese_name": "会计入门 Accounting Primer",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Accounting Primer"
+      },
+      {
+        "chinese_name": "高级公司金融 Advanced Corporate Finance",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "高级公司金融",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Advanced Corporate Finance"
+      },
+      {
+        "chinese_name": "R语言金融应用 Application of R for Finance",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "R语言金融应用",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Application of R for Finance"
+      },
+      {
+        "chinese_name": "应用计量经济学 Applied Econometrics",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "应用计量经济学",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "应用项目 Applied Project",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "公司金融 Corporate Finance",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Corporate Finance"
+      },
+      {
+        "chinese_name": "公司金融管理和战略 Corporate Financial Management & Strategy",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "公司金融管理和战略",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Corporate Financial Management & Strategy"
+      },
+      {
+        "chinese_name": "金融道德与专业标准 Ethics and Professional Standards in Finance",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "金融道德与专业标准",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Ethics and Professional Standards in Finance"
+      },
+      {
+        "chinese_name": "金融职业入门 Finance Careers Primer",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "金融职业入门",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Finance Careers Primer"
+      },
+      {
+        "chinese_name": "金融会计 Financial Accounting",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Financial Accounting"
+      },
+      {
+        "chinese_name": "金融建模 Financial Modelling",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "衍生工具基础 Fundamentals of Derivatives",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "衍生工具基础",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Fundamentals of Derivatives"
+      },
+      {
+        "chinese_name": "投资与投资组合管理 Investments and Portfolio Management",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "投资与投资组合管理",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Investments and Portfolio Management"
+      },
+      {
+        "chinese_name": "管理会计 Management Accounting",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Management Accounting"
+      }
+    ],
+    "curriculum_count": 36
+  },
+  {
+    "major_id": "50069",
+    "detail_url": "https://m.compassedu.hk/majr/50069",
+    "source_url": "https://m.compassedu.hk/majr/50069",
+    "school_name": "帝国理工学院",
+    "major_name_chinese": "水文学与水资源管理理学硕士",
+    "major_name_english": "MSc Hydrology and Water Resources Management",
+    "major_direction": "环境工程",
+    "qs_ranking": 2,
+    "project_category": "",
+    "admission_time": "9月",
+    "project_duration": "1年",
+    "tuition": "42900英镑/年",
+    "project_introduction": "【锐评】这是一个高度专业化和技术化的工程项目，专注于水循环的科学（水文学）及其工程应用（水资源管理）。在气候变化导致全球水资源日益紧张的背景下，该项目具有重要的现实意义。课程内容涵盖水文过程模拟、地下水、洪水管理、水信息学等，技术性非常强，需要申请者具备扎实的工程和数学背景。它并非泛泛的环境管理，而是培养解决具体涉水工程问题的专家。毕业生主要在水务公司、环境咨询公司、政府水利部门和研究机构工作。",
+    "application_requirements": "具有2:1学位，需要土木工程、自然科学、地球科学或其他数学学科背景 需要适当的数学基础，例如A-level数学Grade A或B 不符合所列学术要求但具备丰富相关行业经验的申请者在完成“特殊资格考试”（SQE）后可能会被例外录取",
+    "location": "英国",
+    "language_requirements": {
+      "toefl": {
+        "accepted": false,
+        "total_score": 92,
+        "sub_scores": "L:20 | R:20 | W:20 | S:20"
+      },
+      "ielts": {
+        "accepted": false,
+        "total_score": 6.5,
+        "sub_scores": "L:6 | R:6 | W:6 | S:6"
+      }
+    },
+    "gmat_required": false,
+    "gre_required": false,
+    "application_rounds": [
+      {
+        "round": "1",
+        "timeline": "2025-03-27"
+      },
+      {
+        "round": "2",
+        "timeline": "2025-05-15"
+      },
+      {
+        "round": "3",
+        "timeline": "2024-09-27 2025-01-16"
+      },
+      {
+        "round": "1",
+        "timeline": "2025-03-27"
+      },
+      {
+        "round": "2",
+        "timeline": "2025-05-15"
+      }
+    ],
+    "curriculum": [
+      {
+        "chinese_name": "农业和水 Agriculture and Water",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "土地和地下水污染 Contaminated Land and Groundwater",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "设计项目水文 Design Project Hydrology",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "设计项目水文",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Design Project Hydrology"
+      },
+      {
+        "chinese_name": "环境流体力学 Environmental Fluid Mechanics",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "发展中国家环境管理 Environmental Management in Developing Countries",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "发展中国家环境管理",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Environmental Management in Developing Countries"
+      },
+      {
+        "chinese_name": "地下水流动与水质模拟 Groundwater Flow and Quality Modelling",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "水文地质与地下水 Hydrogeology and Groundwater",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "水信息学 Hydroinformatics",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "水文过程 Hydrological Processes",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "水文测验 Hydrometry",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "数学和统计建模 Mathematical and Statistical Modelling",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "数学和统计建模",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "气象与气候变化 Meterology and Climate Change",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "降雨径流模拟与洪水水文 Rainfall-Runoff Modelling and Flood Hydrology",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "研究论文 Research Dissertation",
+        "english_name": ""
+      }
+    ],
+    "curriculum_count": 19
+  },
+  {
+    "major_id": "50122",
+    "detail_url": "https://m.compassedu.hk/majr/50122",
+    "source_url": "https://m.compassedu.hk/majr/50122",
+    "school_name": "帝国理工学院",
+    "major_name_chinese": "投资与财富管理理学硕士",
+    "major_name_english": "MSc Investment and Wealth Management",
+    "major_direction": "金融",
+    "qs_ranking": 2,
+    "project_category": "",
+    "admission_time": "9月",
+    "project_duration": "1年",
+    "tuition": "47500英镑/年",
+    "project_introduction": "【锐评】这是一个专注于金融“买方”的精英项目。与侧重投行（卖方）的传统金融硕士不同，它更深入地探讨资产配置、投资组合管理、另类投资和为高净值客户服务的财富管理策略。项目依然对量化能力有很高要求，但更强调将金融理论应用于真实的投资决策。对于立志成为基金经理、投资分析师、财富管理人或进入对冲基金工作的学生，这是一个定位极其精准的选择。帝国理工商学院的品牌和伦敦的地理优势，为学生进入全球顶级的资产管理公司和私人银行提供了绝佳的跳板。",
+    "application_requirements": "具有认可大学颁发的一等或2:1学位，需要高度定量学科背景，例如会计、商业、经济、工程、金融、数学或科学 申请者应该精通概率、微积分、矩阵代数和实分析 强烈建议申请者进行相关的实习和工作实习 不要求GMAT，但均衡的GMAT成绩将有助于申请，GMAT百分位排名至少需要达到55%，如果参加了GMAT Exam (10th Edition)成绩需要至少达到600（当前平均分为666） 具备GRE成绩（定量部分159分+）也将有助于申请，强烈建议定量背景较弱的申请者提交GMAT或GRE 需要有一个经过充分研究的职业规划，包含明确的短期和长期目标",
+    "location": "英国",
+    "language_requirements": {
+      "toefl": {
+        "accepted": false,
+        "total_score": 100,
+        "sub_scores": "L:22 | R:22 | W:22 | S:22"
+      },
+      "ielts": {
+        "accepted": false,
+        "total_score": 7,
+        "sub_scores": "L:6.5 | R:6.5 | W:6.5 | S:6.5"
+      }
+    },
+    "gmat_required": false,
+    "gre_required": false,
+    "application_rounds": [
+      {
+        "round": "1",
+        "timeline": "2026-01-07"
+      },
+      {
+        "round": "2",
+        "timeline": "2026-03-11"
+      },
+      {
+        "round": "3",
+        "timeline": "2026-04-29"
+      },
+      {
+        "round": "4",
+        "timeline": "2025-08-20 2025-09-28"
+      },
+      {
+        "round": "1",
+        "timeline": "2026-01-07"
+      },
+      {
+        "round": "2",
+        "timeline": "2026-03-11"
+      },
+      {
+        "round": "3",
+        "timeline": "2026-04-29"
+      }
+    ],
+    "curriculum": [
+      {
+        "chinese_name": "会计入门 Accounting Primer",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Accounting Primer"
+      },
+      {
+        "chinese_name": "R语言金融应用 Applications of R for Finance",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "R语言金融应用",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Applications of R for Finance"
+      },
+      {
+        "chinese_name": "资产分配和投资策略 Asset Allocation and Investment Strategies",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "衍生品 Derivatives",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "金融道德与专业标准 Ethics and Professional Standards in Finance",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "金融道德与专业标准",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Ethics and Professional Standards in Finance"
+      },
+      {
+        "chinese_name": "金融计量经济学 Financial Econometrics",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "金融计量经济学",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "金融建模 Financial Modelling",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "金融职业入门 Finance Careers Primer",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "金融职业入门",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Finance Careers Primer"
+      },
+      {
+        "chinese_name": "项目评估导论 Introduction to Project Valuation",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Introduction to Project Valuation"
+      },
+      {
+        "chinese_name": "投资与投资组合管理 Investments and Portfolio Management",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "投资与投资组合管理",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Investments and Portfolio Management"
+      },
+      {
+        "chinese_name": "宏观经济学 Macro Economics",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "宏观经济学",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Macro Economics"
+      },
+      {
+        "chinese_name": "市场与证券 Markets and Securities",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "市场与证券",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "金融数学 Mathematics for Finance",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Mathematics for Finance"
+      }
+    ],
+    "curriculum_count": 28
+  },
+  {
+    "major_id": "50087",
+    "detail_url": "https://m.compassedu.hk/majr/50087",
+    "source_url": "https://m.compassedu.hk/majr/50087",
+    "school_name": "帝国理工学院",
+    "major_name_chinese": "负责任开采与金属金融理学硕士",
+    "major_name_english": "MSc Responsible Mining and Metals Finance",
+    "major_direction": "金融",
+    "qs_ranking": 2,
+    "project_category": "",
+    "admission_time": "9月",
+    "project_duration": "1年",
+    "tuition": "46600英镑/年",
+    "project_introduction": "【锐评】这是一个极为稀有和独特的交叉学科项目，依托于帝国理工世界顶级的皇家矿业学院。它将矿业工程、地球科学与现代金融、项目评估和ESG原则相结合。在新能源转型（需要大量关键矿产）和全球对可持续发展日益重视的背景下，该项目毕业生具备不可替代的专业优势。它培养的是能够理解矿产项目全生命周期，并能从技术、金融和可持续性三个维度进行评估的顶尖人才。对于有工程、地科或经济学背景，并希望在矿业金融、大宗商品交易或资源行业投行部门发展的学生，这几乎是全球范围内独一无二的选择。",
+    "application_requirements": "具有2:1学位，需要工程学、物理科学或经济学背景（包含大量数学成分） 适当的经验虽然不是必需的，但将是一个优势 需要申请ATAS证书",
+    "location": "英国",
+    "language_requirements": {
+      "toefl": {
+        "accepted": false,
+        "total_score": 92,
+        "sub_scores": "L:20 | R:20 | W:20 | S:20"
+      },
+      "ielts": {
+        "accepted": false,
+        "total_score": 6.5,
+        "sub_scores": "L:6 | R:6 | W:6 | S:6"
+      }
+    },
+    "gmat_required": false,
+    "gre_required": false,
+    "application_rounds": [
+      {
+        "round": "1",
+        "timeline": "2025-03-27"
+      },
+      {
+        "round": "2",
+        "timeline": "2025-05-15"
+      },
+      {
+        "round": "3",
+        "timeline": "2024-09-27 2025-01-16"
+      },
+      {
+        "round": "1",
+        "timeline": "2025-03-27"
+      },
+      {
+        "round": "2",
+        "timeline": "2025-05-15"
+      }
+    ],
+    "curriculum": [
+      {
+        "chinese_name": "管理与商业 Management and Business",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "管理与商业",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Management and Business"
+      },
+      {
+        "chinese_name": "资源地质学与地球科学 Resource Geology and Geoscience",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "项目评估 Project Evaluation",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "实地考察 Field Trip",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "金融数学 Mathematics for Finance",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Mathematics for Finance"
+      },
+      {
+        "chinese_name": "投资与投资组合管理 Investment and Portfolio Management",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "投资与投资组合管理",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Investment and Portfolio Management"
+      },
+      {
+        "chinese_name": "衍生产品 Derivatives",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "资源地质与评估 Resource Geology and Evaluation",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "采矿与矿物加工 Mining and Minerals Processing",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "矿业金融与管理 Mining Finance and Management",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "矿业金融与管理",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Mining Finance and Management"
+      },
+      {
+        "chinese_name": "矿业中的环境与社会考虑 Environmental and Social Considerations in Mining",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "论文 Dissertations",
+        "english_name": ""
+      }
+    ],
+    "curriculum_count": 19
+  },
+  {
+    "major_id": "50055",
+    "detail_url": "https://m.compassedu.hk/majr/50055",
+    "source_url": "https://m.compassedu.hk/majr/50055",
+    "school_name": "帝国理工学院",
+    "major_name_chinese": "航空学、流量管理与流体结构相互作用高级计算方法理学硕士",
+    "major_name_english": "MSc Advanced Computational Methods for Aeronautics, Flow Management and Fluid-Structure Interaction",
+    "major_direction": "机械工程",
+    "qs_ranking": 2,
+    "project_category": "",
+    "admission_time": "9月",
+    "project_duration": "1年",
+    "tuition": "42900英镑/年",
+    "project_introduction": "【锐评】这是一个看名字就知道其“硬核”程度的项目。它本质上是一个顶级的计算流体力学（CFD）和计算固体力学（CSM）交叉学科硕士，专注于航空航天领域的应用。录取门槛极高，强烈建议一等学位，说明其对申请者的学术能力有顶格要求。课程深度极深，旨在培养能够开发和应用最前沿计算仿真工具的专家。毕业生是航空航天、F1赛车、国防工业和能源领域（如风力涡轮机设计）等高度依赖数值模拟的行业所渴求的顶尖研发人才。这是一个为学神准备的、通往计算仿真领域金字塔尖的项目。",
+    "application_requirements": "具有2:1学位，需要工程学、物理学、数学或计算机科学背景 强烈建议具备一等学位，学校只录取成绩达到2:1且成绩非常接近一等学位的申请者 需要申请ATAS证书",
+    "location": "英国",
+    "language_requirements": {
+      "toefl": {
+        "accepted": false,
+        "total_score": 92,
+        "sub_scores": "L:20 | R:20 | W:20 | S:20"
+      },
+      "ielts": {
+        "accepted": false,
+        "total_score": 6.5,
+        "sub_scores": "L:6 | R:6 | W:6 | S:6"
+      }
+    },
+    "gmat_required": false,
+    "gre_required": false,
+    "application_rounds": [
+      {
+        "round": "1",
+        "timeline": "2024-09-27 2025-06-30"
+      }
+    ],
+    "curriculum": [
+      {
+        "chinese_name": "流体动力学导论 Introduction to Fluid Dynamics",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Introduction to Fluid Dynamics"
+      },
+      {
+        "chinese_name": "编程概论 Introduction to Programming",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Introduction to Programming"
+      },
+      {
+        "chinese_name": "入门数学 Introductory Mathematics",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Introductory Mathematics"
+      },
+      {
+        "chinese_name": "技术写作和演讲 Technical Writing and Presentations",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "技术写作和演讲",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "修订压力分析 Revision Stress Analysis",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "修订压力分析",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Revision Stress Analysis"
+      },
+      {
+        "chinese_name": "计算线性代数 Computational Linear Algebra",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "计算线性代数",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Computational Linear Algebra"
+      },
+      {
+        "chinese_name": "结构动力学 Structural Dynamics",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "分离流动和流体结构相互作用 Separated Flows and Fluid-Structure Interaction",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "Navier Stokes方程和湍流建模 Navier Stokes Equations and Turbulence Modelling",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "Navier Stokes方程和湍流建模",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "高性能计算 High-Performance Computing",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "高性能计算",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "High-Performance Computing"
+      },
+      {
+        "chinese_name": "流量控制导论 An Introduction to Flow Control",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "An Introduction to Flow Control"
+      },
+      {
+        "chinese_name": "流体动力学基础 Fundamentals of Fluid Mechanics",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "流体动力学基础",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Fundamentals of Fluid Mechanics"
+      },
+      {
+        "chinese_name": "可压缩流量 Compressible Flow",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "有限元方法 Finite Element Methods",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "有限元方法",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Finite Element Methods"
+      }
+    ],
+    "curriculum_count": 30
+  },
+  {
+    "major_id": "50107",
+    "detail_url": "https://m.compassedu.hk/majr/50107",
+    "source_url": "https://m.compassedu.hk/majr/50107",
+    "school_name": "帝国理工学院",
+    "major_name_chinese": "高级机械工程理学硕士",
+    "major_name_english": "MSc Advanced Mechanical Engineering",
+    "major_direction": "机械工程",
+    "qs_ranking": 2,
+    "project_category": "",
+    "admission_time": "9月",
+    "project_duration": "1年",
+    "tuition": "42900英镑/年",
+    "project_introduction": "【锐评】这是帝国理工机械工程系的旗舰硕士项目，其核心优势在于“广度”和“深度”。项目提供了极为丰富的选修课程，覆盖了从热流体、固体力学、控制到制造、生物力学等几乎所有机械工程的前沿分支，允许学生根据自己的兴趣和职业规划定制课程。录取门槛极高，要求申请者必须具备一等荣誉学位，体现了其精英教育的定位。这是一个为顶尖机械工程本科生设计的进阶项目，旨在培养能够解决复杂工程问题的行业领导者或为攻读博士学位打下坚实基础的研究者。",
+    "application_requirements": "具有一等荣誉学位，需要理工科背景 需要申请ATAS证书",
+    "location": "英国",
+    "language_requirements": {
+      "toefl": {
+        "accepted": false,
+        "total_score": 92,
+        "sub_scores": "L:20 | R:20 | W:20 | S:20"
+      },
+      "ielts": {
+        "accepted": false,
+        "total_score": 6.5,
+        "sub_scores": "L:6 | R:6 | W:6 | S:6"
+      }
+    },
+    "gmat_required": false,
+    "gre_required": false,
+    "application_rounds": [
+      {
+        "round": "1",
+        "timeline": "2025-03-27"
+      },
+      {
+        "round": "2",
+        "timeline": "2025-05-15"
+      },
+      {
+        "round": "3",
+        "timeline": "2024-09-27 2025-01-16"
+      },
+      {
+        "round": "1",
+        "timeline": "2025-03-27"
+      },
+      {
+        "round": "2",
+        "timeline": "2025-05-15"
+      }
+    ],
+    "curriculum": [
+      {
+        "chinese_name": "飞机发动机技术 Aircraft Engine Technology",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "飞机发动机技术",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Aircraft Engine Technology"
+      },
+      {
+        "chinese_name": "机械传动技术 Mechanical Transmission Technology",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "机械传动技术",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Mechanical Transmission Technology"
+      },
+      {
+        "chinese_name": "金属加工技术 Metal Processing Technology",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "金属加工技术",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Metal Processing Technology"
+      },
+      {
+        "chinese_name": "车辆推进技术 Vehicle Propulsion Technology",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "车辆推进技术",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Vehicle Propulsion Technology"
+      },
+      {
+        "chinese_name": "计算连续体力学 Computational Continuum Mechanics",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "计算连续体力学",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "断裂力学 Fracture Mechanics",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "核能导论 Introduction to Nuclear Energy",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Introduction to Nuclear Energy"
+      },
+      {
+        "chinese_name": "制造技术与管理 Manufacturing Technology and Management",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "制造技术与管理",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Manufacturing Technology and Management"
+      },
+      {
+        "chinese_name": "摩擦学 Tribology",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "高级控制 Advanced Control",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "高级应力分析 Advanced Stress Analysis",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "高级应力分析",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Advanced Stress Analysis"
+      },
+      {
+        "chinese_name": "高级振动工程 Advanced Vibration Engineering",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "高级振动工程",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Advanced Vibration Engineering"
+      },
+      {
+        "chinese_name": "计算流体力学 Computational Fluid Dynamics",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "计算流体力学",
+        "english_name": ""
+      }
+    ],
+    "curriculum_count": 30
+  },
+  {
+    "major_id": "50123",
+    "detail_url": "https://m.compassedu.hk/majr/50123",
+    "source_url": "https://m.compassedu.hk/majr/50123",
+    "school_name": "帝国理工学院",
+    "major_name_chinese": "管理学理学硕士",
+    "major_name_english": "MSc Management",
+    "major_direction": "管理",
+    "qs_ranking": 2,
+    "project_category": "",
+    "admission_time": "9月",
+    "project_duration": "1年",
+    "tuition": "44000英镑/年",
+    "project_introduction": "【锐评】这是英国乃至全球最顶尖的（Pre-experience）管理学硕士之一，是为非商科背景的优秀毕业生进入顶尖商业领域（尤其是咨询和金融）而设的黄金跳板。项目的核心优势在于帝国理工强大的理工科背景，使其管理学课程也充满了量化分析和逻辑思维的色彩，这在就业市场中非常受欢迎。课程设置全面，覆盖了商科的核心领域。录取竞争极为激烈，虽然对专业背景没有限制，但对申请者的学术能力、量化思维和职业规划有极高要求。对于想从其他专业转入商界的顶尖学生来说，这是最佳选择之一。",
+    "application_requirements": "具有一等或2:1学位，不限专业背景 强烈建议参加GMAT或GRE考试，但如果申请者能提供良好的量化成绩证据，则不是强制性的。GMAT百分位排名至少需要达到55%，如果参加了GMAT Exam (10th Edition)成绩需要至少达到600（当前平均分为666） 具备GRE成绩（定量部分159分+）也将有助于申请 该课程专为工作经验不超过2年的近期毕业生设计，强烈建议申请者具备相关实习和工作经验 需要有一个经过充分研究的职业规划，包含明确的短期和长期目标",
+    "location": "英国",
+    "language_requirements": {
+      "toefl": {
+        "accepted": false,
+        "total_score": 100,
+        "sub_scores": "L:22 | R:22 | W:22 | S:22"
+      },
+      "ielts": {
+        "accepted": false,
+        "total_score": 7,
+        "sub_scores": "L:6.5 | R:6.5 | W:6.5 | S:6.5"
+      }
+    },
+    "gmat_required": false,
+    "gre_required": false,
+    "application_rounds": [
+      {
+        "round": "1",
+        "timeline": "2026-01-07"
+      },
+      {
+        "round": "2",
+        "timeline": "2026-03-11"
+      },
+      {
+        "round": "3",
+        "timeline": "2026-04-29"
+      },
+      {
+        "round": "4",
+        "timeline": "2025-08-20 2025-09-28"
+      },
+      {
+        "round": "1",
+        "timeline": "2026-01-07"
+      },
+      {
+        "round": "2",
+        "timeline": "2026-03-11"
+      },
+      {
+        "round": "3",
+        "timeline": "2026-04-29"
+      }
+    ],
+    "curriculum": [
+      {
+        "chinese_name": "会计 Accounting",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Accounting"
+      },
+      {
+        "chinese_name": "商业经济 Business Economics",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Business Economics"
+      },
+      {
+        "chinese_name": "公司金融 Corporate Finance",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Corporate Finance"
+      },
+      {
+        "chinese_name": "全球运营和项目 Global Operations and Projects",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "创新管理 Innovation Management",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Innovation Management"
+      },
+      {
+        "chinese_name": "营销决策 Marketing Decisions",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Marketing Decisions"
+      },
+      {
+        "chinese_name": "组织行为 Organisational Behaviour",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "战略管理 Strategic Management",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Strategic Management"
+      },
+      {
+        "chinese_name": "创业精神 Entrepreneurship",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "高级公司金融 Advanced Corporate Finance",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "高级公司金融",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Advanced Corporate Finance"
+      },
+      {
+        "chinese_name": "商业分析 Business Analytics",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "创新设计思维 Design Thinking for Innovation",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "创新设计思维",
+        "english_name": ""
+      },
+      {
+        "chinese_name": "",
+        "english_name": "Design Thinking for Innovation"
+      },
+      {
+        "chinese_name": "消费者行为 Consumer Behaviour",
+        "english_name": ""
+      }
+    ],
+    "curriculum_count": 23
+  }
+
+]

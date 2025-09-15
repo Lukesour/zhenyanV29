@@ -13,11 +13,11 @@ class UserBackground(BaseModel):
     
     # Language scores (optional)
     language_test_type: Optional[str] = None  # "TOEFL" or "IELTS"
-    language_total_score: Optional[int] = None
-    language_reading: Optional[int] = None
-    language_listening: Optional[int] = None
-    language_speaking: Optional[int] = None
-    language_writing: Optional[int] = None
+    language_total_score: Optional[float] = None
+    language_reading: Optional[float] = None
+    language_listening: Optional[float] = None
+    language_speaking: Optional[float] = None
+    language_writing: Optional[float] = None
     
     # Standardized test scores (optional)
     gre_total: Optional[int] = None
@@ -94,3 +94,35 @@ class AnalysisReport(BaseModel):
     similar_cases: List[CaseAnalysis]
     background_improvement: Optional[BackgroundImprovement] = None
     radar_scores: List[int]  # 雷达图五项能力得分: [学术能力, 语言能力, 科研背景, 实习背景, 院校背景]
+
+# 霍兰德职业兴趣评估相关模型
+class HollandAnswer(BaseModel):
+    """单个问题的回答"""
+    question_id: int
+    score: int  # 1-5分
+
+class HollandAssessmentRequest(BaseModel):
+    """霍兰德评估请求"""
+    answers: List[HollandAnswer]
+
+class HollandTypeScore(BaseModel):
+    """单个霍兰德类型的得分"""
+    type_code: str  # R, I, A, S, E, C
+    type_name: str  # 现实型, 研究型, 艺术型, 社会型, 企业型, 常规型
+    score: int
+    percentage: float  # 得分百分比
+
+class HollandTypeInterpretation(BaseModel):
+    """霍兰德类型解释"""
+    type_code: str
+    name: str
+    nickname: str
+    characteristics: str
+    typical_careers: List[str]
+
+class HollandAssessmentResult(BaseModel):
+    """霍兰德评估结果"""
+    holland_code: str  # 三字母代码，如 "RIA"
+    type_scores: List[HollandTypeScore]  # 六个类型的得分
+    top_three_types: List[HollandTypeInterpretation]  # 前三名类型的详细解释
+    assessment_date: str  # 评估日期

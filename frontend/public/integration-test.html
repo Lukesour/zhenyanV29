@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>前后端集成测试</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #333;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .test-section {
+            margin-bottom: 25px;
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            background-color: #fafafa;
+        }
+        .test-title {
+            font-weight: bold;
+            font-size: 18px;
+            margin-bottom: 10px;
+            color: #2c3e50;
+        }
+        .test-result {
+            margin: 10px 0;
+            padding: 10px;
+            border-radius: 5px;
+        }
+        .success {
+            background-color: #d4edda;
+            color: #155724;
+            border: 1px solid #c3e6cb;
+        }
+        .error {
+            background-color: #f8d7da;
+            color: #721c24;
+            border: 1px solid #f5c6cb;
+        }
+        .info {
+            background-color: #d1ecf1;
+            color: #0c5460;
+            border: 1px solid #bee5eb;
+        }
+        button {
+            background-color: #007bff;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            margin: 5px;
+            font-size: 14px;
+        }
+        button:hover {
+            background-color: #0056b3;
+        }
+        button:disabled {
+            background-color: #6c757d;
+            cursor: not-allowed;
+        }
+        .config-info {
+            background-color: #e9ecef;
+            padding: 15px;
+            border-radius: 5px;
+            margin-bottom: 20px;
+        }
+        pre {
+            background-color: #f8f9fa;
+            padding: 10px;
+            border-radius: 5px;
+            overflow-x: auto;
+            font-size: 12px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🚀 前后端集成测试</h1>
+        
+        <div class="config-info">
+            <strong>当前配置信息：</strong><br>
+            <strong>前端域名：</strong> <span id="frontend-url"></span><br>
+            <strong>后端 API：</strong> <span id="backend-url"></span><br>
+            <strong>环境：</strong> <span id="environment"></span>
+        </div>
+
+        <div class="test-section">
+            <div class="test-title">1. 配置检查</div>
+            <button onclick="checkConfig()">检查配置</button>
+            <div id="config-result"></div>
+        </div>
+
+        <div class="test-section">
+            <div class="test-title">2. 后端连接测试</div>
+            <button onclick="testBackendConnection()">测试连接</button>
+            <div id="connection-result"></div>
+        </div>
+
+        <div class="test-section">
+            <div class="test-title">3. API 端点测试</div>
+            <button onclick="testApiEndpoints()">测试 API</button>
+            <div id="api-result"></div>
+        </div>
+
+        <div class="test-section">
+            <div class="test-title">4. CORS 测试</div>
+            <button onclick="testCors()">测试 CORS</button>
+            <div id="cors-result"></div>
+        </div>
+
+        <div class="test-section">
+            <div class="test-title">5. 完整流程测试</div>
+            <button onclick="testFullFlow()">测试完整流程</button>
+            <div id="flow-result"></div>
+        </div>
+
+        <div class="test-section">
+            <div class="test-title">测试日志</div>
+            <pre id="test-logs"></pre>
+        </div>
+    </div>
+
+    <script>
+        // 模拟前端配置逻辑
+        function getApiBaseUrl() {
+            // 优先使用环境变量（在实际前端中会从 process.env 读取）
+            const envApiUrl = null; // 在测试页面中无法获取 process.env
+            
+            if (envApiUrl) {
+                return envApiUrl;
+            }
+
+            // 在浏览器环境中进行动态检测
+            if (typeof window !== 'undefined') {
+                // 如果在生产环境（通过Cloudflare访问）
+                if (window.location.hostname === 'zhenyan.asia' || window.location.hostname === 'www.zhenyan.asia') {
+                    return 'https://api.zhenyan.asia';
+                }
+                
+                // 如果在 Cloudflare Pages 预览环境或其他生产环境，使用 Fly.io 后端
+                if (window.location.hostname.includes('.pages.dev') || 
+                    (window.location.hostname !== 'localhost' && 
+                     window.location.hostname !== '127.0.0.1')) {
+                    return 'https://zhenyan-backend.fly.dev';
+                }
+            }
+
+            // 默认开发环境
+            return 'http://localhost:8000';
+        }
+
+        let logs = [];
+
+        function log(message) {
+            const timestamp = new Date().toLocaleTimeString();
+            const logMessage = `[${timestamp}] ${message}`;
+            logs.push(logMessage);
+            document.getElementById('test-logs').textContent = logs.join('\n');
+            console.log(logMessage);
+        }
+
+        function showResult(elementId, message, isSuccess = true) {
+            const element = document.getElementById(elementId);
+            element.innerHTML = `<div class="test-result ${isSuccess ? 'success' : 'error'}">${message}</div>`;
+        }
+
+        function showInfo(elementId, message) {
+            const element = document.getElementById(elementId);
+            element.innerHTML = `<div class="test-result info">${message}</div>`;
+        }
+
+        // 初始化页面
+        function initPage() {
+            document.getElementById('frontend-url').textContent = window.location.origin;
+            document.getElementById('backend-url').textContent = getApiBaseUrl();
+            document.getElementById('environment').textContent = 
+                window.location.hostname === 'localhost' ? '开发环境' : '生产环境';
+            
+            log('页面初始化完成');
+        }
+
+        // 1. 检查配置
+        function checkConfig() {
+            log('开始检查配置...');
+            
+            const frontendUrl = window.location.origin;
+            const backendUrl = getApiBaseUrl();
+            
+            let configInfo = `
+                <strong>前端地址：</strong> ${frontendUrl}<br>
+                <strong>后端地址：</strong> ${backendUrl}<br>
+                <strong>协议匹配：</strong> ${frontendUrl.startsWith('https') === backendUrl.startsWith('https') ? '✅' : '⚠️'}<br>
+                <strong>跨域设置：</strong> ${frontendUrl !== backendUrl ? '需要 CORS' : '同域'}
+            `;
+            
+            showInfo('config-result', configInfo);
+            log('配置检查完成');
+        }
+
+        // 2. 测试后端连接
+        async function testBackendConnection() {
+            log('开始测试后端连接...');
+            
+            try {
+                const response = await fetch(`${getApiBaseUrl()}/health`, {
+                    method: 'GET',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    }
+                });
+                
+                if (response.ok) {
+                    const data = await response.json();
+                    showResult('connection-result', `✅ 后端连接成功！状态: ${data.status}`, true);
+                    log('后端连接测试通过');
+                } else {
+                    showResult('connection-result', `❌ 后端响应错误: ${response.status}`, false);
+                    log(`后端连接失败: ${response.status}`);
+                }
+            } catch (error) {
+                showResult('connection-result', `❌ 连接失败: ${error.message}`, false);
+                log(`后端连接异常: ${error.message}`);
+            }
+        }
+
+        // 3. 测试 API 端点
+        async function testApiEndpoints() {
+            log('开始测试 API 端点...');
+            
+            const endpoints = [
+                { path: '/health', name: '健康检查' },
+                { path: '/health/detailed', name: '详细健康检查' },
+                { path: '/api/similar-cases?limit=3', name: '相似案例' },
+                { path: '/docs', name: 'API 文档' }
+            ];
+            
+            let results = [];
+            
+            for (const endpoint of endpoints) {
+                try {
+                    const response = await fetch(`${getApiBaseUrl()}${endpoint.path}`);
+                    const status = response.ok ? '✅' : '❌';
+                    results.push(`${status} ${endpoint.name}: ${response.status}`);
+                    log(`API 测试 - ${endpoint.name}: ${response.status}`);
+                } catch (error) {
+                    results.push(`❌ ${endpoint.name}: 连接失败`);
+                    log(`API 测试失败 - ${endpoint.name}: ${error.message}`);
+                }
+            }
+            
+            showInfo('api-result', results.join('<br>'));
+            log('API 端点测试完成');
+        }
+
+        // 4. 测试 CORS
+        async function testCors() {
+            log('开始测试 CORS...');
+            
+            try {
+                // 尝试一个简单的跨域请求
+                const response = await fetch(`${getApiBaseUrl()}/health`, {
+                    method: 'GET',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    }
+                });
+                
+                if (response.ok) {
+                    showResult('cors-result', '✅ CORS 配置正常，跨域请求成功', true);
+                    log('CORS 测试通过');
+                } else {
+                    showResult('cors-result', `⚠️ 请求成功但状态异常: ${response.status}`, false);
+                    log(`CORS 测试警告: ${response.status}`);
+                }
+            } catch (error) {
+                if (error.message.includes('CORS')) {
+                    showResult('cors-result', `❌ CORS 配置错误: ${error.message}`, false);
+                    log(`CORS 错误: ${error.message}`);
+                } else {
+                    showResult('cors-result', `❌ 网络错误: ${error.message}`, false);
+                    log(`CORS 测试网络错误: ${error.message}`);
+                }
+            }
+        }
+
+        // 5. 测试完整流程
+        async function testFullFlow() {
+            log('开始测试完整流程...');
+            
+            try {
+                // 1. 健康检查
+                log('步骤 1: 健康检查');
+                const healthResponse = await fetch(`${getApiBaseUrl()}/health`);
+                if (!healthResponse.ok) throw new Error('健康检查失败');
+                
+                // 2. 获取相似案例（无需认证）
+                log('步骤 2: 获取相似案例');
+                const casesResponse = await fetch(`${getApiBaseUrl()}/api/similar-cases?limit=3`);
+                if (!casesResponse.ok) throw new Error('获取相似案例失败');
+                
+                const cases = await casesResponse.json();
+                
+                // 3. 检查 API 文档
+                log('步骤 3: 检查 API 文档');
+                const docsResponse = await fetch(`${getApiBaseUrl()}/docs`);
+                if (!docsResponse.ok) throw new Error('API 文档访问失败');
+                
+                showResult('flow-result', 
+                    `✅ 完整流程测试通过！<br>
+                     - 健康检查: ✅<br>
+                     - 相似案例: ✅ (获取到 ${cases.length} 个案例)<br>
+                     - API 文档: ✅`, true);
+                
+                log('完整流程测试通过');
+                
+            } catch (error) {
+                showResult('flow-result', `❌ 流程测试失败: ${error.message}`, false);
+                log(`完整流程测试失败: ${error.message}`);
+            }
+        }
+
+        // 页面加载时初始化
+        window.onload = initPage;
+    </script>
+</body>
+</html>
