@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>给美意姊妹的生日祝福</title>
+    <style>
+        /* --- 字体引入 --- */
+        @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;700&family=Dancing+Script:wght@700&family=Lato:wght@400;700&family=Merriweather:ital@1&display=swap');
+
+        /* --- 基础样式 --- */
+        :root {
+            --bg-color: #FDF6E3; /* 柔和的米白背景 */
+            --card-bg-color: rgba(255, 255, 255, 0.85); /* 半透明卡片背景 */
+            --text-color: #5D4037; /* 温暖的深棕色文字 */
+            --accent-color: #C0A062; /* 柔和的金色点缀 */
+            --quote-border-color: #D3C4A3; /* 引用边框色 */
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Lato', 'Helvetica Neue', Arial, 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.8;
+            overflow-x: hidden;
+            padding: 4rem 1rem;
+        }
+
+        /* --- 动态背景 --- */
+        .background-animation {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            background: linear-gradient(315deg, rgba(255, 217, 102, 0.1), rgba(168, 218, 220, 0.1), rgba(224, 187, 228, 0.1));
+            animation: gradient-animation 20s ease infinite;
+            background-size: 400% 400%;
+        }
+
+        @keyframes gradient-animation {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        /* --- 内容卡片 --- */
+        .card {
+            max-width: 800px;
+            margin: 0 auto;
+            background: var(--card-bg-color);
+            padding: 3rem 4rem;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        /* --- 排版样式 --- */
+        header {
+            text-align: center;
+            margin-bottom: 3rem;
+            border-bottom: 1px solid var(--quote-border-color);
+            padding-bottom: 2rem;
+        }
+
+        h1 {
+            font-family: 'Dancing Script', cursive;
+            font-size: 3.5rem;
+            color: var(--text-color);
+            font-weight: 700;
+        }
+
+        .subtitle {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.5rem;
+            color: var(--accent-color);
+            margin-top: 0.5rem;
+        }
+
+        main p {
+            font-size: 1.1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        blockquote {
+            font-family: 'Merriweather', serif;
+            font-style: italic;
+            font-size: 1.2rem;
+            margin: 2.5rem 1rem;
+            padding: 1.5rem;
+            border-left: 4px solid var(--accent-color);
+            background-color: rgba(243, 237, 220, 0.4);
+            border-radius: 0 8px 8px 0;
+        }
+
+        em {
+            color: #a56a6a; /* 给peer pressure和anxiety一个不同的颜色 */
+            font-style: italic;
+        }
+
+        strong {
+            font-weight: 700;
+            color: var(--accent-color);
+        }
+
+        footer {
+            text-align: right;
+            margin-top: 4rem;
+        }
+
+        .signature {
+            font-family: 'Dancing Script', cursive;
+            font-size: 2rem;
+            color: var(--text-color);
+        }
+        
+        /* --- 滚动淡入动画 --- */
+        .fade-in-section {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+        }
+
+        .fade-in-section.is-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* --- 音乐播放器 --- */
+       /* #music-player {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            width: 50px;
+            height: 50px;
+            background-color: var(--accent-color);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            cursor: pointer;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+            font-size: 1.5rem;
+            transition: transform 0.2s ease;
+        }
+
+        #music-player:hover {
+            transform: scale(1.1);
+        }*/
+        
+        /* 响应式设计 */
+        @media (max-width: 768px) {
+            body {
+                padding: 1rem 0.5rem;
+            }
+            .card {
+                padding: 2rem 1.5rem;
+            }
+            h1 {
+                font-size: 2.5rem;
+            }
+            .subtitle {
+                font-size: 1.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="background-animation"></div>
+
+    <div class="card">
+        <header class="fade-in-section">
+            <h1>To: 美意姊妹</h1>
+            <p class="subtitle">愿平安喜乐的灵与你同在</p>
+        </header>
+
+        <main>
+            <p class="fade-in-section">美意，谢谢你！</p>
+            <p class="fade-in-section">在你的身上，我看见了基督，活的基督，也正是因着看见这活的基督，叫我生命成熟长大。</p>
+            <p class="fade-in-section">也知道你最近会有些  <em>peer pressure</em>。</p>
+            <p class="fade-in-section">如同歌罗西人与神的关系一样，撒旦有时候会让智慧、学位这些蒙蔽我们，虽然他们其中也有真理的影子。</p>
+            <p class="fade-in-section">但就像真钞和假钞一样，当你天天摸真钞的时候，你一眼就能看清楚假钞。</p>
+            <p class="fade-in-section">但因着环境的原因，我们有时不得不去接触假钞，但一不小心，就中了撒旦的圈套。</p>
+            <p class="fade-in-section"><em>anxiety</em> 是来自撒旦的，他用各种各样的东西来远离我们和神的关系，败坏我们这些神的儿女，让我们感到 <em>anxiety</em>。</p>
+            <p class="fade-in-section">而基督徒的美德是<strong>一无挂虑</strong>和谦让宜人！</p>
+            <p class="fade-in-section">所以无论什么都不能叫我们远离神，远离神所赐予的<strong>平安喜乐</strong>！</p>
+            
+            <blockquote class="fade-in-section">
+                箴四 23 “你要切切保守你心，因为生命的果效发之于心。”
+            </blockquote>
+            <blockquote class="fade-in-section">
+                诗五七 7 “神啊，我心坚定，我心坚定。我要唱诗，我要歌颂。”
+            </blockquote>
+            
+            <p class="fade-in-section">我们实在是需要从主领受怜悯和恩典，使我们允许他来坚固我们的心。</p>
+            <p class="fade-in-section">神如此爱我们，绝不愿意看见他的儿女因着学业、工作而感到 <em>anxiety</em>。</p>
+            <p class="fade-in-section">成为班级第一或者博士不一定能为主尽更大的功用。</p>
+            <p class="fade-in-section">倪柝声弟兄所在的时期，有许许多多的弟兄姊妹的学位比倪弟兄高，摩西也必然不是那个时代最有学问的人。</p>
+            <p class="fade-in-section">求主保守、祝福美意姊妹，赐予美意够用的智慧、体力与精力！</p>
+            <p class="fade-in-section">以马内利，愿平安喜乐的灵与美意姊妹同在！</p>
+        </main>
+
+        <footer class="fade-in-section">
+            <p class="signature">From 苏涵弟兄</p>
+        </footer>
+    </div>
+<!-- 
+    <audio id="background-music" loop>
+        <source src="YOUR_MUSIC_FILE.mp3" type="audio/mpeg">
+        您的浏览器不支持音频播放。
+    </audio>
+    <div id="music-player">
+        <span id="play-icon">▶</span>
+    </div> -->
+
+
+    <script>
+        // --- 滚动淡入动画 ---
+        document.addEventListener("DOMContentLoaded", function() {
+            const sections = document.querySelectorAll('.fade-in-section');
+
+            const observer = new IntersectionObserver(entries => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-visible');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, {
+                threshold: 0.1
+            });
+
+            sections.forEach(section => {
+                observer.observe(section);
+            });
+        });
+
+        // --- 音乐播放器控制 ---
+        const musicPlayer = document.getElementById('music-player');
+        const audio = document.getElementById('background-music');
+        const playIcon = document.getElementById('play-icon');
+
+        musicPlayer.addEventListener('click', function() {
+            if (audio.paused) {
+                audio.play().catch(error => {
+                    console.log("播放失败:", error);
+                    // 提醒用户，音乐文件可能无效
+                    if (!audio.src || audio.src.includes('YOUR_MUSIC_FILE.mp3')) {
+                        alert('温馨提示：音乐文件尚未设置，请修改代码中的 "YOUR_MUSIC_FILE.mp3"为您自己的音乐链接。');
+                    }
+                });
+                playIcon.textContent = '❚❚'; // 暂停符号
+            } else {
+                audio.pause();
+                playIcon.textContent = '▶'; // 播放符号
+            }
+        });
+
+    </script>
+</body>
+</html>
